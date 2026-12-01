@@ -1,0 +1,1474 @@
+drug_id,drug_name,salt_base_group,in_salt_group,drugbank_id,has_chemberta_feature,feature_index
+DRUG00000,(+)-chelidonine,chelidonine,False,,True,7
+DRUG00001,(+)-isoprenaline,isoprenaline,True,,True,391
+DRUG00002,(-)-isoprenaline,isoprenaline,True,,True,1263
+DRUG00003,(-)-MK-801,mk 801,False,,True,67
+DRUG00004,1'-Acetoxychavicol acetate,1 acetoxychavicol,False,,True,307
+DRUG00005,"1,4-chrysenequinone",1 4 chrysenequinone,False,,True,92
+DRUG00006,"1,5-isoquinolinediol",1 5 isoquinolinediol,False,,True,107
+DRUG00007,10-Hydroxycamptothecin,10 hydroxycamptothecin,False,DB12385,True,406
+DRUG00008,10-methoxyharmalan,10 methoxyharmalan,False,,True,53
+DRUG00009,"11-deoxy-16,16-dimethylprostaglandin E2",11 deoxy 16 16 dimethylprostaglandin e2,False,,True,883
+DRUG00010,131I,131i,False,,True,1007
+DRUG00011,15(S)-15-methylprostaglandin E2,15 s 15 methylprostaglandin e2,False,,True,863
+DRUG00012,"16,16-dimethylprostaglandin E2",16 16 dimethylprostaglandin e2,False,,True,1080
+DRUG00013,"1Alpha,25-Dihydroxyvitamin D3",1alpha 25 dihydroxyvitamin d3,False,DB00136,True,1172
+DRUG00014,"2,6-dimethylpiperidine",2 6 dimethylpiperidine,False,,True,1098
+DRUG00015,2-aminobenzenesulfonamide,2 aminobenzenesulfonamide,False,,True,220
+DRUG00016,2-deoxyglucose,2 deoxyglucose,False,,True,1070
+DRUG00017,3-acetamidocoumarin,3 acetamidocoumarin,False,,True,657
+DRUG00018,3-acetylcoumarin,3 acetylcoumarin,False,,True,721
+DRUG00019,3-aminobenzamide,3 aminobenzamide,False,,True,284
+DRUG00020,3-Nitropropionic acid,3 nitropropionic acid,False,,True,867
+DRUG00021,4-Acetylantroquinonol B,4 acetylantroquinonol b,False,,True,1150
+DRUG00022,4-hydroxyphenazone,4 hydroxyphenazone,False,,True,259
+DRUG00023,4-Hydroxytamoxifen,4 hydroxytamoxifen,False,,True,1272
+DRUG00024,5-Aminosalicylic Acid,5 aminosalicylic acid,False,,True,1011
+DRUG00025,6-azathymine,6 azathymine,False,,True,1253
+DRUG00026,6-benzylaminopurine,6 benzylaminopurine,False,,True,829
+DRUG00027,6-bromoindirubin-3'-oxime,6 bromoindirubin 3 oxime,False,,True,1045
+DRUG00028,7-aminocephalosporanic acid,7 aminocephalosporanic acid,False,,True,1167
+DRUG00029,"7-Difluoromethoxyl-5,4’-Di-N-Octylgenistein",7 difluoromethoxyl 5 4 di n octylgenistein,False,,False,-1
+DRUG00030,8-azaguanine,8 azaguanine,False,,True,1111
+DRUG00031,"[5-[2,4-Bis((3S)-3-methylmorpholin-4-yl)pyrido[2,3-d]pyrimidin-7-yl]-2-methoxyphenyl]methanol",5 2 4 bis 3s 3 methylmorpholin 4 yl pyrido 2 3 d pyrimidin 7 yl 2 methoxyphenyl methanol,False,,True,291
+DRUG00032,Abamectin,abamectin,False,,True,633
+DRUG00033,Abexinostat,abexinostat,False,DB12565,True,1266
+DRUG00034,Abt-737,abt 737,False,DB17023,True,1264
+DRUG00035,Acacetin,acacetin,False,,True,105
+DRUG00036,Acebutolol,acebutolol,False,,True,946
+DRUG00037,Aceclofenac,aceclofenac,False,,True,176
+DRUG00038,Acemetacin,acemetacin,False,,True,1204
+DRUG00039,Acenocoumarol,acenocoumarol,False,,True,1216
+DRUG00040,Acepromazine,acepromazine,False,,True,838
+DRUG00041,Acetaminophen,acetaminophen,False,,True,214
+DRUG00042,Acetazolamide,acetazolamide,False,,True,755
+DRUG00043,Acetohexamide,acetohexamide,False,,True,1203
+DRUG00044,Acetylsalicylic acid,acetylsalicylic acid,False,,True,270
+DRUG00045,Acetylsalicylsalicylic acid,acetylsalicylsalicylic acid,False,,True,688
+DRUG00046,Aconitine,aconitine,False,,True,1
+DRUG00047,Acyclovir,acyclovir,False,,True,1327
+DRUG00048,Adalimumab,adalimumab,False,DB00051,False,-1
+DRUG00049,Adalimumab + Methotrexate,adalimumab methotrexate,False,,False,-1
+DRUG00050,Adenosine phosphate,adenosine,False,,True,327
+DRUG00051,Adiphenine,adiphenine,False,,True,751
+DRUG00052,Adrenosterone,adrenosterone,False,,True,430
+DRUG00053,Aed Therapy,aed therapy,False,,False,-1
+DRUG00054,Afatinib,afatinib,False,DB08916,True,1135
+DRUG00055,Ag-1478,ag 1478,False,,True,1268
+DRUG00056,Agro100,agro100,False,DB04998,True,920
+DRUG00057,AH-23848,ah 23848,False,,True,835
+DRUG00058,AH-6809,ah 6809,False,,True,172
+DRUG00059,Ajmaline,ajmaline,False,,True,151
+DRUG00060,Albendazole,albendazole,False,,True,1048
+DRUG00061,Alclometasone,alclometasone,False,,True,403
+DRUG00062,Alcuronium chloride,alcuronium chloride,False,,True,864
+DRUG00063,Alexidine,alexidine,False,,True,817
+DRUG00064,Alfadolone,alfadolone,False,,True,1193
+DRUG00065,Alfaxalone,alfaxalone,False,,True,1288
+DRUG00066,Alfuzosin,alfuzosin,False,,True,456
+DRUG00067,Alimemazine,alimemazine,False,,True,695
+DRUG00068,Alkannin,alkannin,False,,True,803
+DRUG00069,Allantoin,allantoin,False,,True,509
+DRUG00070,Alpelisib,alpelisib,False,DB12015,True,450
+DRUG00071,Alpha-ergocryptine,alpha ergocryptine,False,,True,788
+DRUG00072,Alpha-estradiol,alpha estradiol,False,,True,21
+DRUG00073,Alpha-yohimbine,alpha yohimbine,False,,True,714
+DRUG00074,Alprenolol,alprenolol,False,,True,891
+DRUG00075,Alprostadil,alprostadil,False,,True,462
+DRUG00076,Alsterpaullone,alsterpaullone,False,,True,384
+DRUG00077,Altizide,altizide,False,,True,783
+DRUG00078,Altretamine,altretamine,False,,True,910
+DRUG00079,Alverine,alverine,False,,True,1023
+DRUG00080,Alvespimycin,alvespimycin,False,,True,782
+DRUG00081,Amantadine,amantadine,False,,True,733
+DRUG00082,Ambroxol,ambroxol,False,,True,836
+DRUG00083,Amg51,amg51,False,,True,1208
+DRUG00084,Amikacin,amikacin,False,,True,88
+DRUG00085,Amiloride,amiloride,False,,True,167
+DRUG00086,Aminocaproic Acid,aminocaproic acid,False,,True,1313
+DRUG00087,Aminohippuric acid,aminohippuric acid,False,,True,1259
+DRUG00088,Aminophenazone,aminophenazone,False,,True,310
+DRUG00089,Aminophylline,aminophylline,False,,True,353
+DRUG00090,Amiodarone,amiodarone,False,,True,662
+DRUG00091,Amiprilose,amiprilose,False,,True,987
+DRUG00092,Amitriptyline,amitriptyline,False,,True,978
+DRUG00093,Amodiaquine,amodiaquine,False,,True,277
+DRUG00094,Amoxapine,amoxapine,False,,True,485
+DRUG00095,Amoxicillin,amoxicillin,False,,True,269
+DRUG00096,Amphotericin B,amphotericin b,False,,True,632
+DRUG00097,Ampicillin,ampicillin,False,,True,1042
+DRUG00098,Amprolium,amprolium,False,,True,1340
+DRUG00099,Ampyrone,ampyrone,False,,True,542
+DRUG00100,Amrinone,amrinone,False,,True,469
+DRUG00101,Amylocaine,amylocaine,False,,True,1040
+DRUG00102,Anabasine,anabasine,False,,True,1289
+DRUG00103,Anastrozole,anastrozole,False,DB01217,True,438
+DRUG00104,Androsterone,androsterone,False,,True,1180
+DRUG00105,Anisomycin,anisomycin,False,,True,419
+DRUG00106,Anlotinib,anlotinib,False,DB11885,True,1178
+DRUG00107,Antazoline,antazoline,False,,True,1329
+DRUG00108,Anthracycline,anthracycline,False,DB00694,False,-1
+DRUG00109,"Anthracycline Analogues Including Daunomycin,Epirubicin,Menogaril,Mitoxantrone; Acivicin,Etoposide,Gramicidin D,Colchicine; The Vinca Alkaloids,Vincristine,Vinblastine",anthracycline analogues including daunomycin epirubicin menogaril mitoxantrone acivicin etoposide gramicidin d colchicine the vinca alkaloids vincristine vinblastine,False,,False,-1
+DRUG00110,Anti-Pd1,anti pd1,False,,False,-1
+DRUG00111,Antiepileptic Drug,antiepileptic drug,False,,False,-1
+DRUG00112,Antimycin A,antimycin a,False,,True,1319
+DRUG00113,Antioestrogens,antioestrogens,False,,False,-1
+DRUG00114,Antipyrine,antipyrine,False,,True,1230
+DRUG00115,Antrodia Cinnamomea,antrodia cinnamomea,False,,False,-1
+DRUG00116,Antrodia Cinnamomea + Fluorouracil,antrodia cinnamomea fluorouracil,False,,False,-1
+DRUG00117,Apatinib,apatinib,False,,True,22
+DRUG00118,Apatinib + Paeonol,apatinib paeonol,False,,False,-1
+DRUG00119,Apicidin,apicidin,False,,True,1019
+DRUG00120,Apigenin,apigenin,False,,True,234
+DRUG00121,Apitolisib,apitolisib,False,DB12180,True,654
+DRUG00122,Apomorphine,apomorphine,False,,True,1157
+DRUG00123,Apramycin,apramycin,False,,True,63
+DRUG00124,AR-A014418,ar a014418,False,,True,1182
+DRUG00125,Arachidonic Acid,arachidonic acid,False,,True,797
+DRUG00126,Arachidonyltrifluoromethane,arachidonyltrifluoromethane,False,,True,624
+DRUG00127,Arecoline,arecoline,False,DB04365,True,429
+DRUG00128,Aromatase Inhibitor,aromatase inhibitor,False,,False,-1
+DRUG00129,Arotinoid acid,arotinoid acid,False,,True,1037
+DRUG00130,Arsenic,arsenic,False,,True,417
+DRUG00131,Arsenic trioxide,arsenic trioxide,False,DB01169,True,1314
+DRUG00132,Artemisinin,artemisinin,False,,True,816
+DRUG00133,Articaine,articaine,False,,True,1176
+DRUG00134,Ascorbic acid,ascorbic acid,False,,True,1145
+DRUG00135,Asiaticoside,asiaticoside,False,,True,1330
+DRUG00136,Asparaginate,asparaginate,False,,True,1271
+DRUG00137,Aspirin,aspirin,False,DB00945,True,768
+DRUG00138,Astemizole,astemizole,False,,True,1044
+DRUG00139,Astragaloside Iv + Oxaliplatin,astragaloside iv oxaliplatin,False,,False,-1
+DRUG00140,Atorvastatin,atorvastatin,False,,True,766
+DRUG00141,Atovaquone,atovaquone,False,,True,825
+DRUG00142,Atractyloside,atractyloside,False,,True,552
+DRUG00143,Atropine methonitrate,atropine methonitrate,False,,True,873
+DRUG00144,Atropine oxide,atropine oxide,False,,True,204
+DRUG00145,Axitinib,axitinib,False,DB06626,True,1103
+DRUG00146,Azacitidine,azacitidine,False,DB00928,True,1124
+DRUG00147,Azacyclonol,azacyclonol,False,,True,935
+DRUG00148,Azaperone,azaperone,False,,True,595
+DRUG00149,Azapropazone,azapropazone,False,,True,559
+DRUG00150,Azathioprine,azathioprine,False,,True,1100
+DRUG00151,Azlocillin,azlocillin,False,,True,392
+DRUG00152,Aztreonam,aztreonam,False,,True,497
+DRUG00153,Bacampicillin,bacampicillin,False,,True,304
+DRUG00154,Bacitracin,bacitracin,False,,True,1274
+DRUG00155,Baclofen,baclofen,False,,True,1161
+DRUG00156,Baicalein,baicalein,False,DB16101,True,1294
+DRUG00157,Baicalin,baicalin,False,,True,1242
+DRUG00158,Bambuterol,bambuterol,False,,True,1151
+DRUG00159,Beclometasone,beclometasone,False,,True,57
+DRUG00160,Bemegride,bemegride,False,,True,261
+DRUG00161,Bendroflumethiazide,bendroflumethiazide,False,,True,685
+DRUG00162,Benfluorex,benfluorex,False,,True,630
+DRUG00163,Benfotiamine,benfotiamine,False,,True,842
+DRUG00164,Benperidol,benperidol,False,,True,370
+DRUG00165,Benserazide,benserazide,False,,True,183
+DRUG00166,Benzamil,benzamil,False,,True,1169
+DRUG00167,Benzathine benzylpenicillin,benzathine benzylpenicillin,False,,True,1020
+DRUG00168,Benzbromarone,benzbromarone,False,,True,1153
+DRUG00169,Benzethonium chloride,benzethonium chloride,False,,True,896
+DRUG00170,Benzocaine,benzocaine,False,,True,761
+DRUG00171,Benzonatate,benzonatate,False,,True,224
+DRUG00172,Benzydamine,benzydamine,False,,True,300
+DRUG00173,Benzylpenicillin,benzylpenicillin,False,,True,564
+DRUG00174,Bephenium hydroxynaphthoate,bephenium hydroxynaphthoate,False,,True,1338
+DRUG00175,Bepridil,bepridil,False,,True,924
+DRUG00176,Berberine,berberine,False,DB04115,True,96
+DRUG00177,Berberine + Cisplatin,berberine cisplatin,False,,False,-1
+DRUG00178,Bergenin,bergenin,False,,True,161
+DRUG00179,Beta-Elemene,beta elemene,False,,True,1175
+DRUG00180,Beta-escin,beta escin,False,,True,724
+DRUG00181,Beta-Lapachone,beta lapachone,False,,True,997
+DRUG00182,Beta-Sitosterol,beta sitosterol,False,,True,1226
+DRUG00183,Betahistine,betahistine,False,,True,1200
+DRUG00184,Betamethasone,betamethasone,False,,True,191
+DRUG00185,Betaxolol,betaxolol,False,,True,735
+DRUG00186,Betazole,betazole,False,,True,1137
+DRUG00187,Bethanechol,bethanechol,False,,True,1187
+DRUG00188,Betonicine,betonicine,False,,True,980
+DRUG00189,Betulin,betulin,False,,True,608
+DRUG00190,Betulinic Acid,betulinic acid,False,DB12480,True,280
+DRUG00191,Bezafibrate,bezafibrate,False,,True,20
+DRUG00192,BI853520,bi853520,False,,True,918
+DRUG00193,Bicalutamide,bicalutamide,False,DB01128,True,330
+DRUG00194,Bicuculline,bicuculline,False,,True,981
+DRUG00195,Biotin,biotin,False,,True,603
+DRUG00196,Biperiden,biperiden,False,,True,1243
+DRUG00197,Bisacodyl,bisacodyl,False,,True,749
+DRUG00198,Bisoprolol,bisoprolol,False,,True,650
+DRUG00199,Bleomycin,bleomycin,False,DB00290,True,504
+DRUG00200,Boldine,boldine,False,,True,522
+DRUG00201,Bortezomib,bortezomib,False,DB00188,True,605
+DRUG00202,Bretylium tosilate,bretylium tosilate,False,,True,885
+DRUG00203,Brinzolamide,brinzolamide,False,,True,823
+DRUG00204,Bromocriptine,bromocriptine,False,DB01200,True,862
+DRUG00205,Bromopride,bromopride,False,,True,223
+DRUG00206,Bromperidol,bromperidol,False,,True,827
+DRUG00207,Brompheniramine,brompheniramine,False,,True,1278
+DRUG00208,Bucladesine,bucladesine,False,,True,114
+DRUG00209,Budesonide,budesonide,False,,True,1227
+DRUG00210,Bufalin,bufalin,False,,True,1275
+DRUG00211,Bufexamac,bufexamac,False,,True,604
+DRUG00212,Buflomedil,buflomedil,False,,True,747
+DRUG00213,Bumetanide,bumetanide,False,,True,1295
+DRUG00214,Bupivacaine,bupivacaine,False,,True,794
+DRUG00215,Bupropion,bupropion,False,,True,959
+DRUG00216,Buspirone,buspirone,False,,True,181
+DRUG00217,Butacaine,butacaine,False,,True,354
+DRUG00218,Butamben,butamben,False,,True,1190
+DRUG00219,Butein,butein,False,,True,815
+DRUG00220,Butirosin,butirosin,False,,True,187
+DRUG00221,Butoconazole,butoconazole,False,,True,904
+DRUG00222,Butylparaben,butylparaben,False,,True,625
+DRUG00223,BW-B70C,bw b70c,False,,True,30
+DRUG00224,C-75,c 75,False,,True,319
+DRUG00225,Cabazitaxel,cabazitaxel,False,DB06772,True,439
+DRUG00226,Cabergoline,cabergoline,False,DB00248,True,1325
+DRUG00227,Cabozantinib,cabozantinib,False,DB08875,True,757
+DRUG00228,Caffeic Acid,caffeic acid,False,,True,1088
+DRUG00229,Caffeine,caffeine,False,DB00201,True,1077
+DRUG00230,Calcitriol,calcitriol,False,DB00136,True,1293
+DRUG00231,Calcium folinate,calcium folinate,False,,True,81
+DRUG00232,Calcium pantothenate,calcium pantothenate,False,,True,1282
+DRUG00233,Calmidazolium,calmidazolium,False,,True,528
+DRUG00234,Calycanthine,calycanthine,False,,True,1290
+DRUG00235,Camptothecin,camptothecin,False,DB04690,True,1334
+DRUG00236,Canadine,canadine,False,,True,1055
+DRUG00237,Canavanine,canavanine,False,,True,760
+DRUG00238,Canertinib Hcl,canertinib,False,,True,364
+DRUG00239,Canrenoic acid,canrenoic acid,False,,True,1231
+DRUG00240,Cantharidin,cantharidin,False,,True,227
+DRUG00241,Capecitabine,capecitabine,False,DB01101,True,408
+DRUG00242,Capecitabine + Oxaliplatin,capecitabine oxaliplatin,False,,False,-1
+DRUG00243,Capsaicin,capsaicin,False,DB06774,True,1102
+DRUG00244,Captopril,captopril,False,,True,754
+DRUG00245,Carbachol,carbachol,False,,True,24
+DRUG00246,Carbamazepine,carbamazepine,False,,True,802
+DRUG00247,Carbarsone,carbarsone,False,,True,634
+DRUG00248,Carbenoxolone,carbenoxolone,False,,True,155
+DRUG00249,Carbimazole,carbimazole,False,,True,1281
+DRUG00250,Carbinoxamine,carbinoxamine,False,,True,278
+DRUG00251,Carboplatin,carboplatin,False,DB00958,True,1323
+DRUG00252,Carcinine,carcinine,False,,True,520
+DRUG00253,Carfilzomib,carfilzomib,False,DB08889,True,190
+DRUG00254,Carisoprodol,carisoprodol,False,,True,577
+DRUG00255,Carmustine,carmustine,False,DB00262,True,317
+DRUG00256,Carteolol,carteolol,False,,True,1215
+DRUG00257,Catalpol,catalpol,False,,True,669
+DRUG00258,Cefaclor,cefaclor,False,,True,960
+DRUG00259,Cefadroxil,cefadroxil,False,,True,848
+DRUG00260,Cefalonium,cefalonium,False,,True,1072
+DRUG00261,Cefalotin,cefalotin,False,,True,764
+DRUG00262,Cefamandole,cefamandole,False,,True,1012
+DRUG00263,Cefapirin,cefapirin,False,,True,153
+DRUG00264,Cefazolin,cefazolin,False,,True,884
+DRUG00265,Cefepime,cefepime,False,,True,13
+DRUG00266,Cefixime,cefixime,False,,True,569
+DRUG00267,Cefmetazole,cefmetazole,False,,True,437
+DRUG00268,Cefoperazone,cefoperazone,False,,True,140
+DRUG00269,Ceforanide,ceforanide,False,,True,468
+DRUG00270,Cefotaxime,cefotaxime,False,,True,1353
+DRUG00271,Cefotetan,cefotetan,False,,True,1211
+DRUG00272,Cefoxitin,cefoxitin,False,,True,619
+DRUG00273,Cefsulodin,cefsulodin,False,,True,37
+DRUG00274,Ceftazidime,ceftazidime,False,,True,1071
+DRUG00275,Cefuroxime,cefuroxime,False,,True,773
+DRUG00276,Celastrol,celastrol,False,,True,440
+DRUG00277,Celecoxib,celecoxib,False,,True,553
+DRUG00278,Cephaeline,cephaeline,False,,True,297
+DRUG00279,Cephalexin,cephalexin,False,,True,1082
+DRUG00280,Ceritinib,ceritinib,False,DB09063,True,1126
+DRUG00281,Cetirizine,cetirizine,False,,True,282
+DRUG00282,Cetuximab,cetuximab,False,DB00002,False,-1
+DRUG00283,Cetuximab + Folfox(Fluorouracil + Leucovorin + Oxaliplatin),cetuximab folfox fluorouracil leucovorin oxaliplatin,False,,False,-1
+DRUG00284,Ch12,ch12,False,,False,-1
+DRUG00285,Chemotherapy,chemotherapy,False,,False,-1
+DRUG00286,Chicago Sky Blue 6B,chicago sky blue 6b,False,,True,421
+DRUG00287,Chidamide,chidamide,False,,True,104
+DRUG00288,Chlorambucil,chlorambucil,False,,True,341
+DRUG00289,Chloramphenicol,chloramphenicol,False,,True,129
+DRUG00290,Chlorantraniliprole,chlorantraniliprole,False,,True,711
+DRUG00291,Chlorcyclizine,chlorcyclizine,False,,True,1050
+DRUG00292,Chlorhexidine,chlorhexidine,False,,True,1181
+DRUG00293,Chlormezanone,chlormezanone,False,,True,502
+DRUG00294,Chlorogenic Acid,chlorogenic acid,False,,True,395
+DRUG00295,Chloropyramine,chloropyramine,False,,True,561
+DRUG00296,Chloropyrazine,chloropyrazine,False,,True,741
+DRUG00297,Chloroquine,chloroquine,False,,True,1318
+DRUG00298,Chlorphenamine,chlorphenamine,False,,True,1352
+DRUG00299,Chlorphenesin,chlorphenesin,False,,True,1342
+DRUG00300,Chlorpromazine,chlorpromazine,False,,True,1028
+DRUG00301,Chlorpropamide,chlorpropamide,False,,True,263
+DRUG00302,Chlorprothixene,chlorprothixene,False,,True,185
+DRUG00303,Chlortetracycline,chlortetracycline,False,,True,696
+DRUG00304,Chlorthalidone,chlorthalidone,False,,True,283
+DRUG00305,Chlorzoxazone,chlorzoxazone,False,,True,1089
+DRUG00306,Cholecalciferol,cholecalciferol,False,,True,992
+DRUG00307,Chrysin,chrysin,False,,True,4
+DRUG00308,Cicloheximide,cicloheximide,False,,True,59
+DRUG00309,Ciclopirox,ciclopirox,False,,True,931
+DRUG00310,Ciclosporin,ciclosporin,False,,True,195
+DRUG00311,Cimetidine,cimetidine,False,,True,130
+DRUG00312,Cinchocaine,cinchocaine,False,,True,912
+DRUG00313,Cinchonidine,cinchonidine,False,,True,101
+DRUG00314,Cinchonine,cinchonine,False,,True,531
+DRUG00315,Cinnamaldehyde,cinnamaldehyde,False,DB14184,True,1347
+DRUG00316,Cinnarizine,cinnarizine,False,,True,972
+DRUG00317,Cinoxacin,cinoxacin,False,,True,1224
+DRUG00318,Ciprofibrate,ciprofibrate,False,,True,1256
+DRUG00319,Ciprofloxacin,ciprofloxacin,False,,True,1296
+DRUG00320,Cisapride,cisapride,False,,True,71
+DRUG00321,Cisplatin,cisplatin,False,DB00515,True,210
+DRUG00322,Cisplatin + Baicalein,cisplatin baicalein,False,,False,-1
+DRUG00323,Cisplatin + Decitabine,cisplatin decitabine,False,,False,-1
+DRUG00324,Cisplatin + Fluorouracil,cisplatin fluorouracil,False,,False,-1
+DRUG00325,Cisplatin + Lidocaine,cisplatin lidocaine,False,,False,-1
+DRUG00326,Cisplatin + Shenqifuzheng,cisplatin shenqifuzheng,False,,False,-1
+DRUG00327,Cisplatin + Sulforaphane,cisplatin sulforaphane,False,,False,-1
+DRUG00328,Citalopram,citalopram,False,,True,1205
+DRUG00329,Citiolone,citiolone,False,,True,1120
+DRUG00330,Clebopride,clebopride,False,,True,804
+DRUG00331,Clemizole,clemizole,False,,True,780
+DRUG00332,Clenbuterol,clenbuterol,False,,True,1339
+DRUG00333,Clidinium bromide,clidinium bromide,False,,True,117
+DRUG00334,Clindamycin,clindamycin,False,,True,800
+DRUG00335,Clioquinol,clioquinol,False,,True,447
+DRUG00336,Clobetasol,clobetasol,False,,True,1113
+DRUG00337,Clofazimine,clofazimine,False,,True,257
+DRUG00338,Clofibrate,clofibrate,False,,True,1261
+DRUG00339,Clofilium tosylate,clofilium,False,,True,149
+DRUG00340,Clomifene,clomifene,False,,True,459
+DRUG00341,Clomipramine,clomipramine,False,,True,495
+DRUG00342,Clonidine,clonidine,False,,True,68
+DRUG00343,Clopamide,clopamide,False,,True,694
+DRUG00344,Cloperastine,cloperastine,False,,True,188
+DRUG00345,Clopidogrel,clopidogrel,False,DB00758,True,507
+DRUG00346,Clorgiline,clorgiline,False,,True,407
+DRUG00347,Clorsulon,clorsulon,False,,True,137
+DRUG00348,Clotrimazole,clotrimazole,False,,True,1260
+DRUG00349,Cloxacillin,cloxacillin,False,,True,1134
+DRUG00350,Clozapine,clozapine,False,,True,665
+DRUG00351,Colchicine,colchicine,False,DB01394,True,44
+DRUG00352,Colforsin,colforsin,False,,True,1219
+DRUG00353,Colistin,colistin,False,,True,1179
+DRUG00354,Conessine,conessine,False,,True,1199
+DRUG00355,Convolamine,convolamine,False,,True,467
+DRUG00356,Coralyne,coralyne,False,,True,76
+DRUG00357,Corticosterone,corticosterone,False,,True,337
+DRUG00358,Cortisone,cortisone,False,DB14681,True,134
+DRUG00359,Corylin + Etoposide,corylin etoposide,False,,False,-1
+DRUG00360,Corynanthine,corynanthine,False,,True,609
+DRUG00361,Cotinine,cotinine,False,,True,328
+DRUG00362,CP-863187,cp 863187,False,,True,996
+DRUG00363,Crizotinib,crizotinib,False,DB08865,True,349
+DRUG00364,Crizotinib + Curcumin,crizotinib curcumin,False,,False,-1
+DRUG00365,Cromoglicic acid,cromoglicic acid,False,,True,1092
+DRUG00366,Crotamiton,crotamiton,False,,True,1087
+DRUG00367,Cupric sulfate,cupric,False,,True,850
+DRUG00368,Curcumin,curcumin,False,DB11672,True,933
+DRUG00369,Curcumin + Gemcitabine,curcumin gemcitabine,False,,False,-1
+DRUG00370,Curcumin + Tamoxifen,curcumin tamoxifen,False,,False,-1
+DRUG00371,Curcumol + Doxorubicin,curcumol doxorubicin,False,,False,-1
+DRUG00372,Cyanocobalamin,cyanocobalamin,False,,True,1110
+DRUG00373,Cyclacillin,cyclacillin,False,,True,1039
+DRUG00374,Cyclic Adenosine Monophosphate,cyclic adenosine monophosphate,False,,True,1029
+DRUG00375,Cyclizine,cyclizine,False,,True,765
+DRUG00376,Cyclobenzaprine,cyclobenzaprine,False,,True,182
+DRUG00377,Cycloheximide,cycloheximide,False,,True,1057
+DRUG00378,Cyclopamine,cyclopamine,False,,True,394
+DRUG00379,Cyclopenthiazide,cyclopenthiazide,False,,True,499
+DRUG00380,Cyclopentolate,cyclopentolate,False,,True,141
+DRUG00381,Cyclophosphamide,cyclophosphamide,False,DB00531,True,340
+DRUG00382,Cyclophosphamide + Doxorubicin + Vincristine + Prednisone + Rituximab,cyclophosphamide doxorubicin vincristine prednisone rituximab,False,,False,-1
+DRUG00383,Cycloserine,cycloserine,False,,True,1017
+DRUG00384,Cyclosporine,cyclosporine,False,DB00091,True,1239
+DRUG00385,Cyflumetofen,cyflumetofen,False,,True,329
+DRUG00386,Cyproheptadine,cyproheptadine,False,,True,1046
+DRUG00387,Cyproterone,cyproterone,False,,True,1192
+DRUG00388,Cytarabine,cytarabine,False,DB00987,True,713
+DRUG00389,Cytisine,cytisine,False,,True,479
+DRUG00390,Cytosine Arabinoside,cytosine arabinoside,False,DB00987,True,498
+DRUG00391,Cytoxan + Doxorubicin + Fluorouracil,cytoxan doxorubicin fluorouracil,False,,False,-1
+DRUG00392,Cytoxan + Epirubicin + Fluorouracil,cytoxan epirubicin fluorouracil,False,,False,-1
+DRUG00393,Cytoxan + Pirarubicin + Fluorouracil,cytoxan pirarubicin fluorouracil,False,,False,-1
+DRUG00394,Dabrafenib,dabrafenib,False,DB08912,True,477
+DRUG00395,Dabrafenib + Trametinib,dabrafenib trametinib,False,,False,-1
+DRUG00396,Dacarbazine,dacarbazine,False,DB00851,True,372
+DRUG00397,Dactolisib,dactolisib,False,DB11651,True,1246
+DRUG00398,Danazol,danazol,False,,True,940
+DRUG00399,Dantrolene,dantrolene,False,,True,451
+DRUG00400,Dapsone,dapsone,False,,True,899
+DRUG00401,Dapt,dapt,False,,True,1084
+DRUG00402,Dasatinib,dasatinib,False,DB01254,True,99
+DRUG00403,Dasatinib + Quercetin,dasatinib quercetin,False,,False,-1
+DRUG00404,Daunorubcin Hydrochloride,daunorubcin,False,,False,-1
+DRUG00405,Daunorubicin,daunorubicin,False,DB00694,True,482
+DRUG00406,Debrisoquin,debrisoquin,False,,True,901
+DRUG00407,Decitabine,decitabine,False,DB01262,True,790
+DRUG00408,Deferoxamine,deferoxamine,False,,True,728
+DRUG00409,Dehydrocholic acid,dehydrocholic acid,False,,True,521
+DRUG00410,Delsoline,delsoline,False,,True,954
+DRUG00411,Deltamethrin,deltamethrin,False,,True,425
+DRUG00412,Demecarium bromide,demecarium bromide,False,,True,344
+DRUG00413,Demeclocycline,demeclocycline,False,,True,350
+DRUG00414,Dendrosomal Curcumin,dendrosomal curcumin,False,,False,-1
+DRUG00415,Depudecin,depudecin,False,,True,312
+DRUG00416,Dequalinium chloride,dequalinium chloride,False,,True,738
+DRUG00417,Desipramine,desipramine,False,,True,934
+DRUG00418,Desoxycortone,desoxycortone,False,,True,121
+DRUG00419,Dexamethasone,dexamethasone,False,DB01234,True,556
+DRUG00420,Dexibuprofen,dexibuprofen,False,,True,1221
+DRUG00421,Dexmedetomidine,dexmedetomidine,False,,True,1214
+DRUG00422,Dexpanthenol,dexpanthenol,False,,True,115
+DRUG00423,Dexpropranolol,dexpropranolol,False,,True,93
+DRUG00424,Dextromethorphan,dextromethorphan,False,,True,525
+DRUG00425,Dezocine,dezocine,False,,True,196
+DRUG00426,Diazoxide,diazoxide,False,,True,530
+DRUG00427,Dibenziodolium,dibenziodolium,False,,True,847
+DRUG00428,Dichlorodiamineplatinum,dichlorodiamineplatinum,False,,False,-1
+DRUG00429,Diclofenac,diclofenac,False,,True,1229
+DRUG00430,Diclofenamide,diclofenamide,False,,True,245
+DRUG00431,Dicloxacillin,dicloxacillin,False,,True,455
+DRUG00432,Dicoumarol,dicoumarol,False,,True,785
+DRUG00433,Dicyclomine,dicyclomine,False,,True,963
+DRUG00434,Dienestrol,dienestrol,False,,True,999
+DRUG00435,Diethylcarbamazine,diethylcarbamazine,False,,True,746
+DRUG00436,Diethylstilbestrol,diethylstilbestrol,False,,True,744
+DRUG00437,Diflorasone,diflorasone,False,,True,599
+DRUG00438,Diflunisal,diflunisal,False,,True,266
+DRUG00439,Digitoxigenin,digitoxigenin,False,,True,401
+DRUG00440,Digoxigenin,digoxigenin,False,,True,591
+DRUG00441,Digoxin,digoxin,False,,True,431
+DRUG00442,Dihydroergocristine,dihydroergocristine,False,,True,505
+DRUG00443,Dihydroergotamine,dihydroergotamine,False,,True,861
+DRUG00444,Dihydrostreptomycin,dihydrostreptomycin,False,,True,568
+DRUG00445,Dilazep,dilazep,False,,True,706
+DRUG00446,Diloxanide,diloxanide,False,,True,1038
+DRUG00447,Diltiazem,diltiazem,False,,True,913
+DRUG00448,Dimenhydrinate,dimenhydrinate,False,,True,558
+DRUG00449,Dimethadione,dimethadione,False,,True,1109
+DRUG00450,Dimethyloxalylglycine,dimethyloxalylglycine,False,,True,371
+DRUG00451,Dinoprost,dinoprost,False,,True,449
+DRUG00452,Dinoprostone,dinoprostone,False,,True,1123
+DRUG00453,Diosbulbin B,diosbulbin b,False,,True,75
+DRUG00454,Dioxybenzone,dioxybenzone,False,,True,150
+DRUG00455,Diperodon,diperodon,False,,True,821
+DRUG00456,Diphemanil Methylsulfate,diphemanil methylsulfate,False,,True,859
+DRUG00457,Diphenhydramine,diphenhydramine,False,,True,201
+DRUG00458,Diphenidol,diphenidol,False,,True,453
+DRUG00459,Diphenylpyraline,diphenylpyraline,False,,True,795
+DRUG00460,Dipivefrine,dipivefrine,False,,True,635
+DRUG00461,Dipyridamole,dipyridamole,False,,True,41
+DRUG00462,Dirithromycin,dirithromycin,False,,True,1073
+DRUG00463,Disopyramide,disopyramide,False,,True,793
+DRUG00464,Disulfiram,disulfiram,False,,True,581
+DRUG00465,Dizocilpine,dizocilpine,False,,True,332
+DRUG00466,DL-alpha-Tocopherol,dl alpha tocopherol,False,,True,637
+DRUG00467,DL-PPMP,dl ppmp,False,,True,367
+DRUG00468,DL-thiorphan,dl thiorphan,False,,True,985
+DRUG00469,Dobutamine,dobutamine,False,,True,677
+DRUG00470,Docetaxel,docetaxel,False,DB01248,True,652
+DRUG00471,Docosahexaenoic acid ethyl ester,docosahexaenoic acid ethyl ester,False,,True,1143
+DRUG00472,Domperidone,domperidone,False,,True,486
+DRUG00473,Dopamine,dopamine,False,,True,1223
+DRUG00474,Dorzolamide,dorzolamide,False,,True,314
+DRUG00475,Dosulepin,dosulepin,False,,True,422
+DRUG00476,Dovitinib,dovitinib,False,DB05928,True,1240
+DRUG00477,Doxazosin,doxazosin,False,,True,168
+DRUG00478,Doxepin,doxepin,False,,True,1146
+DRUG00479,Doxorubicin,doxorubicin,True,DB00997,True,510
+DRUG00480,Doxorubicin + Apigenin,doxorubicin apigenin,False,,False,-1
+DRUG00481,Doxorubicin + Curcumin,doxorubicin curcumin,False,,False,-1
+DRUG00482,Doxorubicin + Cyclophosphamide,doxorubicin cyclophosphamide,False,,False,-1
+DRUG00483,Doxorubicin + Shenqifuzheng,doxorubicin shenqifuzheng,False,,False,-1
+DRUG00484,Doxorubicin + Taxol,doxorubicin taxol,False,,False,-1
+DRUG00485,Doxorubicin Hydrochloride,doxorubicin,True,DB00997,True,445
+DRUG00486,Doxycycline,doxycycline,False,DB00254,True,309
+DRUG00487,Doxylamine,doxylamine,False,,True,658
+DRUG00488,Drofenine,drofenine,False,,True,1114
+DRUG00489,Droperidol,droperidol,False,,True,500
+DRUG00490,Dropropizine,dropropizine,False,,True,679
+DRUG00491,Dyclonine,dyclonine,False,,True,770
+DRUG00492,Dydrogesterone,dydrogesterone,False,,True,148
+DRUG00493,Dyphylline,dyphylline,False,,True,544
+DRUG00494,Ebselen,ebselen,False,,True,202
+DRUG00495,Econazole,econazole,False,,True,1262
+DRUG00496,Edrophonium chloride,edrophonium chloride,False,,True,35
+DRUG00497,Eldeline,eldeline,False,,True,547
+DRUG00498,Ellipticine,ellipticine,False,,True,748
+DRUG00499,Emetine,emetine,False,,True,645
+DRUG00500,Enalapril,enalapril,False,,True,1148
+DRUG00501,Enilconazole,enilconazole,False,,True,73
+DRUG00502,Enoxacin,enoxacin,False,,True,359
+DRUG00503,Entinostat + Paclitaxel,entinostat paclitaxel,False,,False,-1
+DRUG00504,Enzalutamide,enzalutamide,False,DB08899,True,136
+DRUG00505,Epiandrosterone,epiandrosterone,False,,True,1010
+DRUG00506,Epigallocatechin Gallate,epigallocatechin gallate,False,DB12116,True,974
+DRUG00507,Epigallocatechin Gallate + Cisplatin,epigallocatechin gallate cisplatin,False,,False,-1
+DRUG00508,Epirizole,epirizole,False,,True,923
+DRUG00509,Epirubicin,epirubicin,True,DB00445,True,1127
+DRUG00510,Epirubicin Hydrochloride,epirubicin,True,,True,1195
+DRUG00511,Epirubicin/Oxaliplatin/Capecitabine (Eox),epirubicin oxaliplatin capecitabine eox,False,,False,-1
+DRUG00512,Epitiostanol,epitiostanol,False,,True,82
+DRUG00513,Epivincamine,epivincamine,False,,True,643
+DRUG00514,Epothilone B,epothilone b,False,,True,1009
+DRUG00515,Epoxomicin,epoxomicin,False,,True,178
+DRUG00516,Equilin,equilin,False,,True,489
+DRUG00517,Erastin,erastin,False,,True,18
+DRUG00518,Ergocalciferol,ergocalciferol,False,,True,597
+DRUG00519,Ergoloid mesylate,ergoloid,False,,True,1105
+DRUG00520,Eribulin,eribulin,False,DB08871,True,1116
+DRUG00521,Erlotinib,erlotinib,False,DB00530,True,56
+DRUG00522,Erythromycin,erythromycin,False,,True,51
+DRUG00523,Esatenolol,esatenolol,False,,True,290
+DRUG00524,Esculetin,esculetin,False,,True,292
+DRUG00525,Esculin,esculin,False,,True,398
+DRUG00526,Estradiol,estradiol,False,DB00783,True,393
+DRUG00527,Estriol,estriol,False,,True,517
+DRUG00528,Estrone,estrone,False,,True,649
+DRUG00529,Estropipate,estropipate,False,,True,1147
+DRUG00530,Etacrynic acid,etacrynic acid,False,,True,239
+DRUG00531,Etamivan,etamivan,False,,True,1312
+DRUG00532,Etamsylate,etamsylate,False,,True,378
+DRUG00533,Etanercept,etanercept,False,DB00005,False,-1
+DRUG00534,Etanidazole,etanidazole,False,,True,676
+DRUG00535,Ethambutol,ethambutol,False,,True,737
+DRUG00536,Ethanol,ethanol,False,DB00898,True,142
+DRUG00537,Ethanol Extract Of Spica Prunellae,ethanol extract of spica prunellae,False,,False,-1
+DRUG00538,Ethaverine,ethaverine,False,,True,83
+DRUG00539,Ethionamide,ethionamide,False,,True,246
+DRUG00540,Ethisterone,ethisterone,False,,True,1117
+DRUG00541,Ethosuximide,ethosuximide,False,,True,598
+DRUG00542,Ethotoin,ethotoin,False,,True,1331
+DRUG00543,Ethoxyquin,ethoxyquin,False,,True,1343
+DRUG00544,Eticlopride,eticlopride,False,,True,922
+DRUG00545,Etidronic acid,etidronic acid,False,,True,647
+DRUG00546,Etifenin,etifenin,False,,True,727
+DRUG00547,Etilefrine,etilefrine,False,,True,560
+DRUG00548,Etiocholanolone,etiocholanolone,False,,True,1267
+DRUG00549,Etodolac,etodolac,False,,True,186
+DRUG00550,Etofenamate,etofenamate,False,,True,448
+DRUG00551,Etofylline,etofylline,False,,True,812
+DRUG00552,Etomidate,etomidate,False,,True,951
+DRUG00553,Etoposide,etoposide,False,DB00773,True,1033
+DRUG00554,Etynodiol,etynodiol,False,,True,251
+DRUG00555,Eucatropine,eucatropine,False,,True,1052
+DRUG00556,Everolimus,everolimus,False,DB01590,True,786
+DRUG00557,Everolimus + Panobinostat,everolimus panobinostat,False,,False,-1
+DRUG00558,Exemestane,exemestane,False,DB00990,True,588
+DRUG00559,Exisulind,exisulind,False,,True,890
+DRUG00560,Famotidine,famotidine,False,,True,898
+DRUG00561,Famprofazone,famprofazone,False,,True,286
+DRUG00562,Fasudil,fasudil,False,,True,1141
+DRUG00563,Felbinac,felbinac,False,,True,436
+DRUG00564,Felodipine,felodipine,False,,True,274
+DRUG00565,Fenbendazole,fenbendazole,False,,True,33
+DRUG00566,Fenbufen,fenbufen,False,,True,930
+DRUG00567,Fendiline,fendiline,False,,True,701
+DRUG00568,Fenofibrate,fenofibrate,False,,True,563
+DRUG00569,Fenoprofen,fenoprofen,False,,True,629
+DRUG00570,Fenoterol,fenoterol,False,,True,119
+DRUG00571,Fenspiride,fenspiride,False,,True,365
+DRUG00572,Fentanyl,fentanyl,False,DB00813,True,700
+DRUG00573,Finasteride,finasteride,False,,True,548
+DRUG00574,Fipexide,fipexide,False,,True,567
+DRUG00575,Fisetin,fisetin,False,,True,1075
+DRUG00576,Flavoxate,flavoxate,False,,True,590
+DRUG00577,Flecainide,flecainide,False,,True,1140
+DRUG00578,Florfenicol,florfenicol,False,,True,1249
+DRUG00579,Flucloxacillin,flucloxacillin,False,,True,154
+DRUG00580,Flucytosine,flucytosine,False,,True,1128
+DRUG00581,Fludarabine,fludarabine,False,DB01073,True,1027
+DRUG00582,Fludrocortisone,fludrocortisone,False,,True,381
+DRUG00583,Flufenamic Acid,flufenamic acid,False,,True,1233
+DRUG00584,Flumequine,flumequine,False,,True,928
+DRUG00585,Flumethasone,flumethasone,False,,True,777
+DRUG00586,Flunarizine,flunarizine,False,,True,396
+DRUG00587,Flunisolide,flunisolide,False,,True,1107
+DRUG00588,Flunixin,flunixin,False,,True,1235
+DRUG00589,Fluocinonide,fluocinonide,False,,True,872
+DRUG00590,Fluorometholone,fluorometholone,False,,True,198
+DRUG00591,Fluoropyrimidine + Oxaliplatin/Paclitaxel,fluoropyrimidine oxaliplatin paclitaxel,False,,False,-1
+DRUG00592,Fluorouracil,fluorouracil,False,DB00544,True,164
+DRUG00593,Fluorouracil + Leucovorin + Irinotecan + Oxaliplatin,fluorouracil leucovorin irinotecan oxaliplatin,False,,False,-1
+DRUG00594,Fluorouracil + Oxaliplatin,fluorouracil oxaliplatin,False,,False,-1
+DRUG00595,Fluorouracil + Oxaliplatin + Irinotecan + Leucovorin,fluorouracil oxaliplatin irinotecan leucovorin,False,,False,-1
+DRUG00596,Fluorouracil + Rosmarinic Acid,fluorouracil rosmarinic acid,False,,False,-1
+DRUG00597,Fluorouracil + Shenqifuzheng,fluorouracil shenqifuzheng,False,,False,-1
+DRUG00598,Fluoxetine,fluoxetine,False,,True,1154
+DRUG00599,Flupentixol,flupentixol,False,,True,125
+DRUG00600,Fluphenazine,fluphenazine,False,,True,915
+DRUG00601,Flurandrenolide,flurandrenolide,False,,True,1066
+DRUG00602,Flurbiprofen,flurbiprofen,False,,True,1170
+DRUG00603,Fluspirilene,fluspirilene,False,,True,432
+DRUG00604,Flutamide,flutamide,False,,True,207
+DRUG00605,Fluticasone,fluticasone,False,,True,833
+DRUG00606,Fluvastatin,fluvastatin,False,,True,965
+DRUG00607,Fluvoxamine,fluvoxamine,False,,True,146
+DRUG00608,Folic Acid,folic acid,False,,True,1284
+DRUG00609,Folinicacid + Fluorouracil + Irinotecan + Oxaliplatin,folinicacid fluorouracil irinotecan oxaliplatin,False,,False,-1
+DRUG00610,Foliosidine,foliosidine,False,,True,1304
+DRUG00611,Fosfosal,fosfosal,False,,True,363
+DRUG00612,Fulvestrant,fulvestrant,False,DB00947,True,179
+DRUG00613,Furaltadone,furaltadone,False,,True,1002
+DRUG00614,Furazolidone,furazolidone,False,,True,1177
+DRUG00615,Furosemide,furosemide,False,,True,720
+DRUG00616,Fursultiamine,fursultiamine,False,,True,1171
+DRUG00617,Fusaric acid,fusaric acid,False,,True,876
+DRUG00618,Fusidic Acid,fusidic acid,False,,True,903
+DRUG00619,Gabapentin,gabapentin,False,,True,160
+DRUG00620,Galantamine,galantamine,False,,True,600
+DRUG00621,Gallamine Triethiodide,gallamine triethiodide,False,,True,405
+DRUG00622,Ganciclovir,ganciclovir,False,,True,594
+DRUG00623,Garcinol + Cisplatin,garcinol cisplatin,False,,False,-1
+DRUG00624,Garcinol + Erlotinib,garcinol erlotinib,False,,False,-1
+DRUG00625,Gefitinib,gefitinib,False,DB00317,True,1060
+DRUG00626,Gefitinib/Erlotinib,gefitinib erlotinib,False,,False,-1
+DRUG00627,Geldanamycin,geldanamycin,False,,True,955
+DRUG00628,Gelsemine,gelsemine,False,,True,1298
+DRUG00629,Gemcitabine,gemcitabine,False,DB00441,True,267
+DRUG00630,Gemcitabine + Cisplatin,gemcitabine cisplatin,False,,False,-1
+DRUG00631,Gemcitabine + Pioglitazone,gemcitabine pioglitazone,False,,False,-1
+DRUG00632,Gemfibrozil,gemfibrozil,False,,True,839
+DRUG00633,Genistein,genistein,False,DB01645,True,607
+DRUG00634,Gentamicin,gentamicin,False,,True,1222
+DRUG00635,Gibberellic acid,gibberellic acid,False,,True,905
+DRUG00636,Gilteritinib,gilteritinib,False,DB12141,True,871
+DRUG00637,Ginkgolide A,ginkgolide a,False,,True,1139
+DRUG00638,Glafenine,glafenine,False,,True,1341
+DRUG00639,Gliclazide,gliclazide,False,,True,42
+DRUG00640,Glimepiride,glimepiride,False,,True,814
+DRUG00641,Glipizide,glipizide,False,,True,230
+DRUG00642,Gliquidone,gliquidone,False,,True,1136
+DRUG00643,Glyburide,glyburide,False,,True,858
+DRUG00644,Glycocholic acid,glycocholic acid,False,,True,501
+DRUG00645,Glycopyrronium bromide,glycopyrronium bromide,False,,True,222
+DRUG00646,Gossypol,gossypol,False,,True,572
+DRUG00647,Gramine,gramine,False,,True,1016
+DRUG00648,Griseofulvin,griseofulvin,False,,True,458
+DRUG00649,Gsk1070916,gsk1070916,False,,True,91
+DRUG00650,Guaifenesin,guaifenesin,False,,True,265
+DRUG00651,Guanabenz,guanabenz,False,,True,106
+DRUG00652,Guanadrel,guanadrel,False,,True,582
+DRUG00653,Guanethidine,guanethidine,False,,True,55
+DRUG00654,GW-8510,gw 8510,False,,True,674
+DRUG00655,H-7,h 7,False,,True,1062
+DRUG00656,H-89,h 89,False,,True,808
+DRUG00657,Halcinonide,halcinonide,False,,True,1064
+DRUG00658,Halofantrine,halofantrine,False,,True,1237
+DRUG00659,Haloperidol,haloperidol,False,,True,1119
+DRUG00660,Harmaline,harmaline,False,,True,917
+DRUG00661,Harmalol,harmalol,False,,True,1251
+DRUG00662,Harman,harman,False,,True,433
+DRUG00663,Harmine,harmine,False,,True,771
+DRUG00664,Harmol,harmol,False,,True,537
+DRUG00665,Harpagoside,harpagoside,False,,True,759
+DRUG00666,HC toxin,hc toxin,False,,True,166
+DRUG00667,Hecogenin,hecogenin,False,,True,1322
+DRUG00668,Heliotrine,heliotrine,False,,True,566
+DRUG00669,Helveticoside,helveticoside,False,,True,123
+DRUG00670,Hemicholinium,hemicholinium,False,,True,1183
+DRUG00671,Heptaminol,heptaminol,False,,True,17
+DRUG00672,Hesperetin,hesperetin,False,,True,979
+DRUG00673,Hesperidin,hesperidin,False,,True,385
+DRUG00674,Hexamethonium bromide,hexamethonium bromide,False,,True,79
+DRUG00675,Hexestrol,hexestrol,False,,True,1043
+DRUG00676,Hexetidine,hexetidine,False,,True,360
+DRUG00677,Hexylcaine,hexylcaine,False,,True,147
+DRUG00678,HNMPA-(AM)3,hnmpa am 3,False,,True,1108
+DRUG00679,Homatropine,homatropine,False,,True,383
+DRUG00680,Homochlorcyclizine,homochlorcyclizine,False,,True,1244
+DRUG00681,Homoharringtonine,homoharringtonine,False,,True,375
+DRUG00682,Homosalate,homosalate,False,,True,889
+DRUG00683,Hormone,hormone,False,,False,-1
+DRUG00684,Huaier Extract,huaier extract,False,,False,-1
+DRUG00685,Hyaluronan,hyaluronan,False,DB08818,False,-1
+DRUG00686,Hycanthone,hycanthone,False,,True,886
+DRUG00687,Hydralazine,hydralazine,False,,True,1069
+DRUG00688,Hydrastine hydrochloride,hydrastine,False,,True,948
+DRUG00689,Hydrastinine,hydrastinine,False,,True,410
+DRUG00690,Hydrochlorothiazide,hydrochlorothiazide,False,,True,961
+DRUG00691,Hydrocortisone,hydrocortisone,False,,True,10
+DRUG00692,Hydrocotarnine,hydrocotarnine,False,,True,124
+DRUG00693,Hydroflumethiazide,hydroflumethiazide,False,,True,36
+DRUG00694,Hydrogen Peroxide,hydrogen peroxide,False,DB11091,True,1196
+DRUG00695,Hydroquinine,hydroquinine,False,,True,914
+DRUG00696,Hydroxyachillin,hydroxyachillin,False,,True,562
+DRUG00697,Hydroxyurea,hydroxyurea,False,DB01005,True,627
+DRUG00698,Hydroxyzine,hydroxyzine,False,,True,1024
+DRUG00699,Hymecromone,hymecromone,False,,True,1346
+DRUG00700,Hyoscyamine,hyoscyamine,False,,True,806
+DRUG00701,Ibrutinib,ibrutinib,False,DB09053,True,1032
+DRUG00702,Icotinib,icotinib,False,DB11737,True,926
+DRUG00703,Idarubicin Hydrochloride,idarubicin,False,,True,703
+DRUG00704,Idoxuridine,idoxuridine,False,,True,61
+DRUG00705,Ifenprodil,ifenprodil,False,,True,1174
+DRUG00706,IFN-α,ifn,False,,False,-1
+DRUG00707,Ifosfamide,ifosfamide,False,,True,126
+DRUG00708,Ikarugamycin,ikarugamycin,False,,True,925
+DRUG00709,Iloprost,iloprost,False,,True,585
+DRUG00710,Im156,im156,False,,True,578
+DRUG00711,Imatinib,imatinib,True,DB00619,True,225
+DRUG00712,Imatinib Mesylate,imatinib,True,,True,324
+DRUG00713,Imidurea,imidurea,False,,True,1163
+DRUG00714,Imipenem,imipenem,False,,True,506
+DRUG00715,Imipramine,imipramine,False,,True,199
+DRUG00716,Indapamide,indapamide,False,,True,1059
+DRUG00717,Indometacin,indometacin,False,,True,515
+DRUG00718,Indoprofen,indoprofen,False,,True,840
+DRUG00719,Insulin,insulin,False,,True,927
+DRUG00720,Intensive Induction Chemotherapy Based On Cytarabine And Idarubicine,intensive induction chemotherapy based on cytarabine and idarubicine,False,,False,-1
+DRUG00721,Interferon-Alpha,interferon alpha,False,,False,-1
+DRUG00722,Interferon-Gamma,interferon gamma,False,,False,-1
+DRUG00723,Iobenguane,iobenguane,False,,True,1185
+DRUG00724,Iocetamic acid,iocetamic acid,False,,True,1036
+DRUG00725,Iodipamide,iodipamide,False,,True,493
+DRUG00726,Iodixanol,iodixanol,False,,True,386
+DRUG00727,Iohexol,iohexol,False,,True,787
+DRUG00728,Ionomycin,ionomycin,False,,True,253
+DRUG00729,Iopamidol,iopamidol,False,,True,1097
+DRUG00730,Iopanoic acid,iopanoic acid,False,,True,1083
+DRUG00731,Iopromide,iopromide,False,,True,100
+DRUG00732,Ioversol,ioversol,False,,True,1096
+DRUG00733,Ioxaglic acid,ioxaglic acid,False,,True,352
+DRUG00734,Ipilimumab,ipilimumab,False,DB06186,False,-1
+DRUG00735,Ipratropium bromide,ipratropium bromide,False,,True,1149
+DRUG00736,Iproniazid,iproniazid,False,,True,596
+DRUG00737,Irinotecan,irinotecan,False,DB00762,True,1130
+DRUG00738,Irinotecan + Calcitriol,irinotecan calcitriol,False,,False,-1
+DRUG00739,Isocarboxazid,isocarboxazid,False,,True,65
+DRUG00740,Isoconazole,isoconazole,False,,True,464
+DRUG00741,Isocorydine,isocorydine,False,,True,1125
+DRUG00742,Isoetarine,isoetarine,False,,True,1335
+DRUG00743,Isoflupredone,isoflupredone,False,,True,518
+DRUG00744,Isometheptene,isometheptene,False,,True,551
+DRUG00745,Isoniazid,isoniazid,False,,True,26
+DRUG00746,Isopropamide iodide,isopropamide iodide,False,,True,579
+DRUG00747,Isosorbide,isosorbide,False,,True,1348
+DRUG00748,Isotretinoin,isotretinoin,False,,True,362
+DRUG00749,Isoxicam,isoxicam,False,,True,1307
+DRUG00750,Isoxsuprine,isoxsuprine,False,,True,549
+DRUG00751,Isradipine,isradipine,False,,True,1142
+DRUG00752,Ixazomib,ixazomib,False,DB09570,True,593
+DRUG00753,Jnj-707,jnj 707,False,,False,-1
+DRUG00754,Josamycin,josamycin,False,,True,1090
+DRUG00755,Jq1,jq1,False,DB17021,True,725
+DRUG00756,Kaempferol,kaempferol,False,,True,424
+DRUG00757,Kanamycin,kanamycin,False,,True,921
+DRUG00758,Karakoline,karakoline,False,,True,550
+DRUG00759,Kawain,kawain,False,,True,287
+DRUG00760,Ketanserin,ketanserin,False,,True,444
+DRUG00761,Ketoconazole,ketoconazole,False,,True,1094
+DRUG00762,Ketoprofen,ketoprofen,False,,True,1252
+DRUG00763,Ketorolac,ketorolac,False,,True,1030
+DRUG00764,Ketotifen,ketotifen,False,,True,2
+DRUG00765,Khellin,khellin,False,,True,1063
+DRUG00766,Kinetin,kinetin,False,,True,9
+DRUG00767,L-Asparaginase,l asparaginase,False,,False,-1
+DRUG00768,L-proline betaine,l proline betaine,False,,True,1003
+DRUG00769,L-Tetrahydropalmatine + Cisplatin,l tetrahydropalmatine cisplatin,False,,False,-1
+DRUG00770,Labetalol,labetalol,False,,True,1276
+DRUG00771,Lactobionic acid,lactobionic acid,False,,True,235
+DRUG00772,Lanatoside C,lanatoside c,False,,True,776
+DRUG00773,Lansoprazole,lansoprazole,False,,True,390
+DRUG00774,Lapatinib,lapatinib,False,DB01259,True,34
+DRUG00775,Lasalocid,lasalocid,False,,True,944
+DRUG00776,Latamoxef,latamoxef,False,,True,1035
+DRUG00777,Lcc-09,lcc 09,False,,False,-1
+DRUG00778,Lcc-09 + Temozolomide,lcc 09 temozolomide,False,,False,-1
+DRUG00779,Leflunomide,leflunomide,False,,True,221
+DRUG00780,Lenalidomide,lenalidomide,False,DB00480,True,570
+DRUG00781,Lenvatinib,lenvatinib,False,DB09078,True,97
+DRUG00782,Leptin,leptin,False,DB05098,True,66
+DRUG00783,Letrozole,letrozole,False,DB01006,True,39
+DRUG00784,Levamisole,levamisole,False,,True,881
+DRUG00785,Levcycloserine,levcycloserine,False,,True,1245
+DRUG00786,Levetiracetam,levetiracetam,False,DB01202,True,335
+DRUG00787,Levobunolol,levobunolol,False,,True,819
+DRUG00788,Levocabastine,levocabastine,False,,True,868
+DRUG00789,Levodopa,levodopa,False,,True,801
+DRUG00790,Levonordefrin,levonordefrin,False,,True,14
+DRUG00791,Levonorgestrel,levonorgestrel,False,,True,626
+DRUG00792,Levopropoxyphene,levopropoxyphene,False,,True,348
+DRUG00793,Levothroid,levothroid,False,,True,1212
+DRUG00794,Levothyroxine sodium,levothyroxine,False,,True,470
+DRUG00795,Lidocaine,lidocaine,False,,True,80
+DRUG00796,Lidoflazine,lidoflazine,False,,True,852
+DRUG00797,Ligustrazine,ligustrazine,False,,True,950
+DRUG00798,Lincomycin,lincomycin,False,,True,718
+DRUG00799,Liothyronine,liothyronine,False,,True,442
+DRUG00800,Lisinopril,lisinopril,False,,True,796
+DRUG00801,Lisuride,lisuride,False,,True,587
+DRUG00802,Lithocholic acid,lithocholic acid,False,,True,991
+DRUG00803,LM-1685,lm 1685,False,,True,420
+DRUG00804,Lobelanidine,lobelanidine,False,,True,668
+DRUG00805,Lobeline,lobeline,False,,True,907
+DRUG00806,Lomefloxacin,lomefloxacin,False,,True,434
+DRUG00807,Lomustine,lomustine,False,,True,1316
+DRUG00808,Loperamide,loperamide,False,,True,541
+DRUG00809,Lopinavir,lopinavir,False,DB01601,True,799
+DRUG00810,Loracarbef,loracarbef,False,,True,574
+DRUG00811,Lorglumide,lorglumide,False,,True,308
+DRUG00812,Lorlatinib,lorlatinib,False,DB12130,True,849
+DRUG00813,Lovastatin,lovastatin,False,,True,321
+DRUG00814,Loxapine,loxapine,False,,True,1207
+DRUG00815,Lumicolchicine,lumicolchicine,False,,True,641
+DRUG00816,Luteolin,luteolin,False,DB15584,True,218
+DRUG00817,LY-294002,ly 294002,False,,True,775
+DRUG00818,Lycorine,lycorine,False,,True,409
+DRUG00819,Lymecycline,lymecycline,False,,True,490
+DRUG00820,Lynestrenol,lynestrenol,False,,True,1152
+DRUG00821,Lysergol,lysergol,False,,True,631
+DRUG00822,Mafenide,mafenide,False,,True,94
+DRUG00823,Mafosfamide,mafosfamide,False,DB12083,True,1291
+DRUG00824,Maprotiline,maprotiline,False,,True,302
+DRUG00825,Martine,martine,False,,False,-1
+DRUG00826,Masoprocol,masoprocol,False,,True,716
+DRUG00827,Mebendazole,mebendazole,False,,True,463
+DRUG00828,Mebeverine,mebeverine,False,,True,617
+DRUG00829,Mecamylamine,mecamylamine,False,,True,874
+DRUG00830,Meclizine,meclizine,False,,True,1210
+DRUG00831,Meclocycline,meclocycline,False,,True,843
+DRUG00832,Meclofenamic acid,meclofenamic acid,False,,True,323
+DRUG00833,Meclofenoxate,meclofenoxate,False,,True,1333
+DRUG00834,Medrysone,medrysone,False,,True,189
+DRUG00835,Mefenamic acid,mefenamic acid,False,,True,1283
+DRUG00836,Mefexamide,mefexamide,False,,True,660
+DRUG00837,Mefloquine,mefloquine,False,,True,488
+DRUG00838,Megestrol,megestrol,False,,True,739
+DRUG00839,Meglumine,meglumine,False,,True,165
+DRUG00840,Melatonin,melatonin,False,,True,139
+DRUG00841,Melphalan,melphalan,False,DB01042,True,693
+DRUG00842,Memantine,memantine,False,,True,880
+DRUG00843,Menadione,menadione,False,,True,671
+DRUG00844,Mepenzolate bromide,mepenzolate bromide,False,,True,103
+DRUG00845,Mephenesin,mephenesin,False,,True,995
+DRUG00846,Mephentermine,mephentermine,False,,True,1164
+DRUG00847,Mephenytoin,mephenytoin,False,,True,1292
+DRUG00848,Meprylcaine,meprylcaine,False,,True,272
+DRUG00849,Meptazinol,meptazinol,False,,True,976
+DRUG00850,Mepyramine,mepyramine,False,,True,540
+DRUG00851,Mercaptopurine,mercaptopurine,False,,True,845
+DRUG00852,Mercurochrome,mercurochrome,False,,True,1121
+DRUG00853,Meropenem,meropenem,False,,True,586
+DRUG00854,Mesalazine,mesalazine,False,,True,601
+DRUG00855,Mesoridazine,mesoridazine,False,,True,28
+DRUG00856,Mestranol,mestranol,False,,True,1166
+DRUG00857,Metacycline,metacycline,False,,True,8
+DRUG00858,Metamizole sodium,metamizole,False,,True,87
+DRUG00859,Metampicillin,metampicillin,False,,True,722
+DRUG00860,Metanephrine,metanephrine,False,,True,174
+DRUG00861,Metapristone,metapristone,False,,True,929
+DRUG00862,Metaraminol,metaraminol,False,,True,947
+DRUG00863,Meteneprost,meteneprost,False,,True,1198
+DRUG00864,Metergoline,metergoline,False,,True,78
+DRUG00865,Metformin,metformin,False,DB00331,True,279
+DRUG00866,Methacholine chloride,methacholine chloride,False,,True,611
+DRUG00867,Methanthelinium bromide,methanthelinium bromide,False,,True,399
+DRUG00868,Methapyrilene,methapyrilene,False,,True,615
+DRUG00869,Methazolamide,methazolamide,False,,True,382
+DRUG00870,Methimazole,methimazole,False,,True,994
+DRUG00871,Methionine sulfoximine,methionine sulfoximine,False,,True,144
+DRUG00872,Methocarbamol,methocarbamol,False,,True,983
+DRUG00873,Methotrexate,methotrexate,False,DB00563,True,705
+DRUG00874,Methotrimeprazine,methotrimeprazine,False,,True,1287
+DRUG00875,Methoxamine,methoxamine,False,,True,473
+DRUG00876,Methoxsalen,methoxsalen,False,,True,1138
+DRUG00877,Methyldopa,methyldopa,False,,True,511
+DRUG00878,Methyldopate,methyldopate,False,,True,524
+DRUG00879,Methylergometrine,methylergometrine,False,,True,127
+DRUG00880,Methylmethcathinone,methylmethcathinone,False,,False,-1
+DRUG00881,Methylprednisolone,methylprednisolone,False,DB00959,True,334
+DRUG00882,Meticrane,meticrane,False,,True,1320
+DRUG00883,Metitepine,metitepine,False,,True,584
+DRUG00884,Metixene,metixene,False,,True,536
+DRUG00885,Metoclopramide,metoclopramide,False,,True,301
+DRUG00886,Metolazone,metolazone,False,,True,1241
+DRUG00887,Metoprolol,metoprolol,False,,True,217
+DRUG00888,Metrifonate,metrifonate,False,,True,684
+DRUG00889,Metrizamide,metrizamide,False,,True,70
+DRUG00890,Metronidazole,metronidazole,False,,True,1122
+DRUG00891,Metyrapone,metyrapone,False,,True,975
+DRUG00892,Mevalolactone,mevalolactone,False,,True,315
+DRUG00893,Mexiletine,mexiletine,False,,True,958
+DRUG00894,MG-262,mg 262,False,,True,622
+DRUG00895,Mianserin,mianserin,False,,True,237
+DRUG00896,Miconazole,miconazole,False,,True,1095
+DRUG00897,Midazolam + Cisplatin,midazolam cisplatin,False,,False,-1
+DRUG00898,Midecamycin,midecamycin,False,,True,1273
+DRUG00899,Midodrine,midodrine,False,,True,763
+DRUG00900,Mifepristone,mifepristone,False,,True,937
+DRUG00901,Milrinone,milrinone,False,,True,1300
+DRUG00902,Mimosine,mimosine,False,,True,1034
+DRUG00903,Minaprine,minaprine,False,,True,621
+DRUG00904,Minocycline,minocycline,False,,True,357
+DRUG00905,Minoxidil,minoxidil,False,,True,240
+DRUG00906,Mitomycin C,mitomycin c,False,DB00305,True,285
+DRUG00907,Mitomycin C + Shenqifuzheng,mitomycin c shenqifuzheng,False,,False,-1
+DRUG00908,Mitotane,mitotane,False,DB00648,True,1186
+DRUG00909,Mitoxantrone,mitoxantrone,False,DB01204,True,347
+DRUG00910,MK-886,mk 886,False,,True,159
+DRUG00911,Modified Allic Bfm 2002 Protocol,modified allic bfm 2002 protocol,False,,False,-1
+DRUG00912,Molindone,molindone,False,,True,276
+DRUG00913,Molsidomine,molsidomine,False,,True,892
+DRUG00914,Mometasone,mometasone,False,,True,957
+DRUG00915,Monastrol,monastrol,False,DB04331,True,666
+DRUG00916,Monensin,monensin,False,,True,967
+DRUG00917,Monobenzone,monobenzone,False,,True,709
+DRUG00918,Monocrotaline,monocrotaline,False,,True,232
+DRUG00919,Monorden,monorden,False,,True,667
+DRUG00920,Montelukast Sodium,montelukast,False,,True,296
+DRUG00921,Morantel,morantel,False,,True,698
+DRUG00922,Moricizine,moricizine,False,,True,964
+DRUG00923,Moroxydine,moroxydine,False,,True,209
+DRUG00924,Morphine,morphine,False,,True,545
+DRUG00925,Moxisylyte,moxisylyte,False,,True,1302
+DRUG00926,Moxonidine,moxonidine,False,,True,1317
+DRUG00927,MS-275,ms 275,False,,True,423
+DRUG00928,Msi-N1014,msi n1014,False,,False,-1
+DRUG00929,Multidrug,multidrug,False,,False,-1
+DRUG00930,Mycophenolic acid,mycophenolic acid,False,,True,351
+DRUG00931,Myosmine,myosmine,False,,True,837
+DRUG00932,Myricetin,myricetin,False,,True,331
+DRUG00933,"N-[(2R)-2,3-dihydroxypropoxy]-3,4-difluoro-2-[(2-fluoro-4-iodophenyl)amino]benzamide",n 2r 2 3 dihydroxypropoxy 3 4 difluoro 2 2 fluoro 4 iodophenyl amino benzamide,False,,True,158
+DRUG00934,N-acetyl-L-aspartic acid,n acetyl l aspartic acid,False,,True,1112
+DRUG00935,N-acetyl-L-leucine,n acetyl l leucine,False,,True,532
+DRUG00936,N-acetylmuramic acid,n acetylmuramic acid,False,,True,397
+DRUG00937,N-Methyl-N-Nitro-N-Nitrosoguanidine,n methyl n nitro n nitrosoguanidine,False,,True,355
+DRUG00938,N-phenylanthranilic acid,n phenylanthranilic acid,False,,True,84
+DRUG00939,N6-methyladenosine,n6 methyladenosine,False,,True,1236
+DRUG00940,Nabumetone,nabumetone,False,,True,742
+DRUG00941,Nadide,nadide,False,,True,1257
+DRUG00942,Nadolol,nadolol,False,,True,128
+DRUG00943,Nafcillin,nafcillin,False,,True,902
+DRUG00944,Naftidrofuryl,naftidrofuryl,False,,True,112
+DRUG00945,Naftifine,naftifine,False,,True,1308
+DRUG00946,Naftopidil,naftopidil,False,,True,767
+DRUG00947,Nalbuphine,nalbuphine,False,,True,1079
+DRUG00948,Nalidixic acid,nalidixic acid,False,,True,1328
+DRUG00949,Naloxone,naloxone,False,,True,480
+DRUG00950,Naltrexone,naltrexone,False,,True,1326
+DRUG00951,Naphazoline,naphazoline,False,,True,72
+DRUG00952,Naproxen,naproxen,False,,True,1309
+DRUG00953,Naringenin,naringenin,False,,True,613
+DRUG00954,Naringin,naringin,False,,True,1297
+DRUG00955,Natamycin,natamycin,False,,True,753
+DRUG00956,Navitoclax,navitoclax,False,DB12340,True,50
+DRUG00957,Neferine,neferine,False,,True,343
+DRUG00958,Neomycin,neomycin,False,,True,402
+DRUG00959,Neostigmine bromide,neostigmine bromide,False,,True,909
+DRUG00960,Neratinib,neratinib,False,DB11828,True,1173
+DRUG00961,Netilmicin,netilmicin,False,,True,1099
+DRUG00962,Niacin,niacin,False,,True,216
+DRUG00963,Nialamide,nialamide,False,,True,441
+DRUG00964,Nicardipine,nicardipine,False,,True,769
+DRUG00965,Nicergoline,nicergoline,False,,True,527
+DRUG00966,Niclosamide,niclosamide,False,,True,203
+DRUG00967,Nifedipine,nifedipine,False,,True,492
+DRUG00968,Nifenazone,nifenazone,False,,True,184
+DRUG00969,Niflumic Acid,niflumic acid,False,,True,446
+DRUG00970,Nifuroxazide,nifuroxazide,False,,True,1085
+DRUG00971,Nifurtimox,nifurtimox,False,,True,939
+DRUG00972,Nilotinib,nilotinib,False,DB04868,True,1081
+DRUG00973,Nimesulide,nimesulide,False,,True,798
+DRUG00974,Nimodipine,nimodipine,False,,True,1049
+DRUG00975,Nintedanib,nintedanib,False,DB09079,True,131
+DRUG00976,Nipecotic acid,nipecotic acid,False,,True,689
+DRUG00977,Niridazole,niridazole,False,,True,1104
+DRUG00978,Nisoxetine,nisoxetine,False,,True,1015
+DRUG00979,Nitrendipine,nitrendipine,False,,True,789
+DRUG00980,Nitrofural,nitrofural,False,,True,472
+DRUG00981,Nitrofurantoin,nitrofurantoin,False,,True,1053
+DRUG00982,Nizatidine,nizatidine,False,,True,1254
+DRUG00983,Nocodazole,nocodazole,False,DB08313,True,1303
+DRUG00984,Nomegestrol,nomegestrol,False,,True,1217
+DRUG00985,Nomifensine,nomifensine,False,,True,1285
+DRUG00986,Norcyclobenzaprine,norcyclobenzaprine,False,,True,152
+DRUG00987,Norethisterone,norethisterone,False,,True,1306
+DRUG00988,Norfloxacin,norfloxacin,False,,True,74
+DRUG00989,Nortriptyline,nortriptyline,False,,True,752
+DRUG00990,Noscapine,noscapine,False,,True,373
+DRUG00991,Novobiocin,novobiocin,False,,True,86
+DRUG00992,NS-398,ns 398,False,,True,1159
+DRUG00993,NU-1025,nu 1025,False,,True,1056
+DRUG00994,Nutlin-3,nutlin 3,False,DB17039,True,1202
+DRUG00995,nutlin-3A,nutlin 3a,False,,True,932
+DRUG00996,Nystatin,nystatin,False,,True,620
+DRUG00997,Octopamine,octopamine,False,,True,1155
+DRUG00998,Octreotide,octreotide,False,,True,908
+DRUG00999,Ofloxacin,ofloxacin,False,,True,945
+DRUG01000,Olaparib,olaparib,False,DB09074,True,911
+DRUG01001,Olaparib + Enzalutamide,olaparib enzalutamide,False,,False,-1
+DRUG01002,Oleandomycin,oleandomycin,False,,True,526
+DRUG01003,Omeprazole,omeprazole,False,,True,952
+DRUG01004,Ondansetron,ondansetron,False,,True,1058
+DRUG01005,Onvansertib,onvansertib,False,DB15110,True,169
+DRUG01006,Orciprenaline,orciprenaline,False,,True,229
+DRUG01007,Orlistat,orlistat,False,,True,243
+DRUG01008,Ornidazole,ornidazole,False,,True,1078
+DRUG01009,Orphenadrine,orphenadrine,False,,True,1006
+DRUG01010,Osi-027,osi 027,False,DB12387,True,427
+DRUG01011,Osimertinib,osimertinib,False,DB09330,True,543
+DRUG01012,Osimertinib + Metformin,osimertinib metformin,False,,False,-1
+DRUG01013,Ouabain,ouabain,False,,True,857
+DRUG01014,Oxaliplatin,oxaliplatin,False,DB00526,True,252
+DRUG01015,Oxamic Acid,oxamic acid,False,,True,255
+DRUG01016,Oxamniquine,oxamniquine,False,,True,413
+DRUG01017,Oxantel,oxantel,False,,True,678
+DRUG01018,Oxaprozin,oxaprozin,False,,True,1206
+DRUG01019,Oxetacaine,oxetacaine,False,,True,1168
+DRUG01020,Oxolamine,oxolamine,False,,True,529
+DRUG01021,Oxolinic acid,oxolinic acid,False,,True,157
+DRUG01022,Oxprenolol,oxprenolol,False,,True,916
+DRUG01023,Oxybenzone,oxybenzone,False,,True,834
+DRUG01024,Oxybuprocaine,oxybuprocaine,False,,True,571
+DRUG01025,Oxybutynin,oxybutynin,False,,True,249
+DRUG01026,Oxymetazoline,oxymetazoline,False,,True,95
+DRUG01027,Oxyphenbutazone,oxyphenbutazone,False,,True,686
+DRUG01028,Oxytetracycline,oxytetracycline,False,,True,642
+DRUG01029,Ozagrel,ozagrel,False,,True,745
+DRUG01030,Paclitaxel,paclitaxel,False,DB01229,True,1315
+DRUG01031,Paclitaxel + Cisplatin,paclitaxel cisplatin,False,,False,-1
+DRUG01032,Paclitaxel + Metformin,paclitaxel metformin,False,,False,-1
+DRUG01033,Paeonol,paeonol,False,DB16830,True,295
+DRUG01034,Palbociclib,palbociclib,False,DB09073,True,461
+DRUG01035,Palmatine,palmatine,False,,True,1270
+DRUG01036,Pancuronium bromide,pancuronium bromide,False,,True,513
+DRUG01037,Panobinostat,panobinostat,False,DB06603,True,0
+DRUG01038,Papaverine,papaverine,False,,True,822
+DRUG01039,Pararosaniline,pararosaniline,False,,True,288
+DRUG01040,Parbendazole,parbendazole,False,,True,379
+DRUG01041,Pargyline,pargyline,False,,True,942
+DRUG01042,Paromomycin,paromomycin,False,,True,830
+DRUG01043,Paroxetine,paroxetine,False,DB00715,True,111
+DRUG01044,Parthenolide,parthenolide,False,DB13063,True,54
+DRUG01045,Pazopanib,pazopanib,False,DB06589,True,813
+DRUG01046,Pd1,pd1,False,,True,1305
+DRUG01047,Peg-IFNα-2a,peg ifn 2a,False,,False,-1
+DRUG01048,Pegifn/Rbv Therapy,pegifn rbv therapy,False,,False,-1
+DRUG01049,Pegylated Alpha Interferon + Ribavirin,pegylated alpha interferon ribavirin,False,,False,-1
+DRUG01050,pegylated interferon-alpha,pegylated interferon alpha,False,,False,-1
+DRUG01051,Pembrolizumab,pembrolizumab,False,DB09037,False,-1
+DRUG01052,Pemetrexed,pemetrexed,False,DB00642,True,895
+DRUG01053,Pempidine,pempidine,False,,True,664
+DRUG01054,Penbutolol,penbutolol,False,,True,583
+DRUG01055,Pentamidine,pentamidine,False,,True,1054
+DRUG01056,Pentetic acid,pentetic acid,False,,True,77
+DRUG01057,Pentetrazol,pentetrazol,False,,True,1067
+DRUG01058,Pentolinium,pentolinium,False,,True,48
+DRUG01059,Pentoxyverine,pentoxyverine,False,,True,809
+DRUG01060,Pepstatin,pepstatin,False,,True,12
+DRUG01061,Pergolide,pergolide,False,,True,538
+DRUG01062,Perhexiline,perhexiline,False,,True,699
+DRUG01063,Perifosine,perifosine,False,DB06641,True,326
+DRUG01064,Perphenazine,perphenazine,False,,True,322
+DRUG01065,Pertuzumab,pertuzumab,False,DB06366,False,-1
+DRUG01066,Pha-665752,pha 665752,False,,True,414
+DRUG01067,Phenacetin,phenacetin,False,,True,457
+DRUG01068,Phenazopyridine,phenazopyridine,False,,True,306
+DRUG01069,Phenelzine,phenelzine,False,,True,412
+DRUG01070,Pheneticillin,pheneticillin,False,,True,968
+DRUG01071,Phenformin,phenformin,False,DB00914,True,546
+DRUG01072,Phenindione,phenindione,False,,True,338
+DRUG01073,Pheniramine,pheniramine,False,,True,1115
+DRUG01074,Phenobarbital,phenobarbital,False,,True,5
+DRUG01075,Phenoxybenzamine,phenoxybenzamine,False,,True,273
+DRUG01076,Phensuximide,phensuximide,False,,True,750
+DRUG01077,Phentolamine,phentolamine,False,,True,1189
+DRUG01078,Phenyl biguanide,phenyl biguanide,False,,True,1018
+DRUG01079,Phenylpropanolamine,phenylpropanolamine,False,,True,1132
+DRUG01080,Phenytoin,phenytoin,False,DB00252,True,244
+DRUG01081,Phthalylsulfathiazole,phthalylsulfathiazole,False,,True,62
+DRUG01082,Physostigmine,physostigmine,False,,True,936
+DRUG01083,Picotamide,picotamide,False,,True,846
+DRUG01084,Picrotoxinin,picrotoxinin,False,,True,31
+DRUG01085,Pilocarpine,pilocarpine,False,,True,415
+DRUG01086,Pimethixene,pimethixene,False,,True,1228
+DRUG01087,Pimozide,pimozide,False,,True,949
+DRUG01088,Pinacidil,pinacidil,False,,True,320
+DRUG01089,Pindolol,pindolol,False,,True,832
+DRUG01090,Pingyangmycin,pingyangmycin,False,,True,791
+DRUG01091,Pioglitazone,pioglitazone,False,,True,173
+DRUG01092,Pipemidic acid,pipemidic acid,False,,True,555
+DRUG01093,Pipenzolate bromide,pipenzolate bromide,False,,True,366
+DRUG01094,Piperacetazine,piperacetazine,False,,True,387
+DRUG01095,Piperacillin,piperacillin,False,,True,250
+DRUG01096,Piperidolate,piperidolate,False,,True,557
+DRUG01097,Piperine,piperine,False,,True,494
+DRUG01098,Piperlongumine,piperlongumine,False,,True,416
+DRUG01099,Piracetam,piracetam,False,,True,49
+DRUG01100,Pirarubicin,pirarubicin,False,DB11616,True,376
+DRUG01101,Pirenperone,pirenperone,False,,True,435
+DRUG01102,Pirenzepine,pirenzepine,False,,True,610
+DRUG01103,Piretanide,piretanide,False,,True,19
+DRUG01104,Piribedil,piribedil,False,,True,212
+DRUG01105,Pirinixic acid,pirinixic acid,False,,True,702
+DRUG01106,Pirlindole,pirlindole,False,,True,206
+DRUG01107,Piromidic acid,piromidic acid,False,,True,1201
+DRUG01108,Piroxicam,piroxicam,False,,True,1068
+DRUG01109,Pivampicillin,pivampicillin,False,,True,311
+DRUG01110,Pivmecillinam,pivmecillinam,False,,True,1332
+DRUG01111,Pizotifen,pizotifen,False,,True,966
+DRUG01112,Plasma-Activated Medium + Trail,plasma activated medium trail,False,,False,-1
+DRUG01113,Platinum,platinum,False,DB12257,True,828
+DRUG01114,Platinum + Fluorouracil,platinum fluorouracil,False,,False,-1
+DRUG01115,Platinum-based doublet chemotherapy,platinum based doublet chemotherapy,False,,False,-1
+DRUG01116,Platycodin D,platycodin d,False,,True,318
+DRUG01117,Plx-4720,plx 4720,False,DB06999,True,656
+DRUG01118,Podofilox,podofilox,False,,True,640
+DRUG01119,Ponatinib,ponatinib,False,DB08901,False,-1
+DRUG01120,Practolol,practolol,False,,True,820
+DRUG01121,Pralidoxime,pralidoxime,False,,True,953
+DRUG01122,Pramocaine,pramocaine,False,,True,740
+DRUG01123,Prasterone,prasterone,False,,True,52
+DRUG01124,Praziquantel,praziquantel,False,DB01058,True,897
+DRUG01125,Prazosin,prazosin,False,,True,1265
+DRUG01126,Prednicarbate,prednicarbate,False,,True,175
+DRUG01127,Prednisolone,prednisolone,False,DB00860,True,233
+DRUG01128,Prednisone,prednisone,False,DB00635,True,628
+DRUG01129,Pregnenolone,pregnenolone,False,,True,618
+DRUG01130,Prenylamine,prenylamine,False,,True,943
+DRUG01131,Prezatide,prezatide,False,,True,460
+DRUG01132,Pridinol,pridinol,False,,True,1344
+DRUG01133,Prilocaine,prilocaine,False,,True,1197
+DRUG01134,Primaquine,primaquine,False,,True,831
+DRUG01135,Primidone,primidone,False,,True,241
+DRUG01136,Proadifen,proadifen,False,,True,681
+DRUG01137,Probenecid,probenecid,False,,True,1337
+DRUG01138,Probucol,probucol,False,,True,697
+DRUG01139,Procainamide,procainamide,False,,True,1101
+DRUG01140,Procaine,procaine,False,,True,109
+DRUG01141,Procarbazine,procarbazine,False,,True,623
+DRUG01142,Prochlorperazine,prochlorperazine,False,,True,25
+DRUG01143,Procyclidine,procyclidine,False,,True,734
+DRUG01144,Profenamine,profenamine,False,,True,400
+DRUG01145,Progesterone,progesterone,False,DB00396,True,38
+DRUG01146,Progesterone Derivatives,progesterone derivatives,False,,False,-1
+DRUG01147,Proglumide,proglumide,False,,True,1269
+DRUG01148,Proguanil,proguanil,False,,True,1280
+DRUG01149,Promazine,promazine,False,,True,208
+DRUG01150,Promethazine,promethazine,False,,True,565
+DRUG01151,Pronetalol,pronetalol,False,,True,213
+DRUG01152,Propafenone,propafenone,False,,True,404
+DRUG01153,Propantheline bromide,propantheline bromide,False,,True,356
+DRUG01154,Proparacaine,proparacaine,False,,True,784
+DRUG01155,Propidium iodide,propidium iodide,False,,True,1299
+DRUG01156,Propofol,propofol,False,DB00818,True,145
+DRUG01157,Propofol + Cisplatin,propofol cisplatin,False,,False,-1
+DRUG01158,Propofol + Paclitaxel,propofol paclitaxel,False,,False,-1
+DRUG01159,Propoxycaine,propoxycaine,False,,True,516
+DRUG01160,Propranolol,propranolol,False,DB00571,True,810
+DRUG01161,Propylthiouracil,propylthiouracil,False,,True,258
+DRUG01162,Proscillaridin,proscillaridin,False,,True,116
+DRUG01163,Protoveratrine A,protoveratrine a,False,,True,710
+DRUG01164,Protriptyline,protriptyline,False,,True,6
+DRUG01165,Proxyphylline,proxyphylline,False,,True,888
+DRUG01166,Pseudopelletierine,pseudopelletierine,False,,True,27
+DRUG01167,Pu-H71,pu h71,False,,True,1091
+DRUG01168,Puromycin,puromycin,False,,True,956
+DRUG01169,Pyrantel,pyrantel,False,,True,1093
+DRUG01170,Pyrazinamide,pyrazinamide,False,,True,762
+DRUG01171,Pyridoxine,pyridoxine,False,,True,418
+DRUG01172,Pyrimethamine,pyrimethamine,False,,True,984
+DRUG01173,Pyrithyldione,pyrithyldione,False,,True,938
+DRUG01174,Pyrvinium,pyrvinium,False,,True,636
+DRUG01175,Quercetin,quercetin,False,DB04216,True,342
+DRUG01176,Quinacrine,quinacrine,False,,True,1158
+DRUG01177,Quinethazone,quinethazone,False,,True,535
+DRUG01178,Quinidine,quinidine,False,,True,118
+DRUG01179,Quinisocaine,quinisocaine,False,,True,1021
+DRUG01180,Quinostatin,quinostatin,False,,True,712
+DRUG01181,Quinpirole,quinpirole,False,,True,1209
+DRUG01182,Quipazine,quipazine,False,,True,723
+DRUG01183,Quisinostat,quisinostat,False,DB12985,True,1118
+DRUG01184,Quizartinib,quizartinib,False,DB12874,True,58
+DRUG01185,Racecadotril,racecadotril,False,,True,534
+DRUG01186,Radioactivity Iodine,radioactivity iodine,False,,False,-1
+DRUG01187,Raloxifene,raloxifene,False,,True,45
+DRUG01188,Raltitrexed,raltitrexed,False,DB00293,True,779
+DRUG01189,Ramifenazone,ramifenazone,False,,True,704
+DRUG01190,Ramipril,ramipril,False,,True,16
+DRUG01191,Ranitidine,ranitidine,False,,True,756
+DRUG01192,Raubasine,raubasine,False,,True,1213
+DRUG01193,Regorafenib,regorafenib,False,DB08896,True,275
+DRUG01194,Remoxipride,remoxipride,False,,True,919
+DRUG01195,Repaglinide,repaglinide,False,,True,781
+DRUG01196,Rescinnamine,rescinnamine,False,,True,197
+DRUG01197,Reserpine,reserpine,False,,True,476
+DRUG01198,Resveratrol,resveratrol,False,,True,970
+DRUG01199,Retrorsine,retrorsine,False,,True,663
+DRUG01200,Rhamnetin,rhamnetin,False,DB16772,True,878
+DRUG01201,Ribavirin,ribavirin,False,DB00811,True,644
+DRUG01202,Ribociclib,ribociclib,False,DB11730,True,1238
+DRUG01203,Riboflavin,riboflavin,False,,True,969
+DRUG01204,Ribostamycin,ribostamycin,False,,True,163
+DRUG01205,Ricinine,ricinine,False,,True,110
+DRUG01206,Rifabutin,rifabutin,False,,True,133
+DRUG01207,Rifampicin,rifampicin,False,,True,503
+DRUG01208,Rilmenidine,rilmenidine,False,,True,1324
+DRUG01209,Riluzole,riluzole,False,,True,389
+DRUG01210,Rimexolone,rimexolone,False,,True,289
+DRUG01211,Risperidone,risperidone,False,,True,811
+DRUG01212,Ritodrine,ritodrine,False,,True,982
+DRUG01213,Ritonavir,ritonavir,False,DB00503,True,11
+DRUG01214,Rituximab,rituximab,False,DB00073,False,-1
+DRUG01215,Rofecoxib,rofecoxib,False,,True,900
+DRUG01216,Rolipram,rolipram,False,,True,687
+DRUG01217,Rolitetracycline,rolitetracycline,False,,True,200
+DRUG01218,Ronidazole,ronidazole,False,,True,281
+DRUG01219,Rosiglitazone,rosiglitazone,False,,True,1047
+DRUG01220,Rotenone,rotenone,False,,True,589
+DRUG01221,Rottlerin,rottlerin,False,,True,336
+DRUG01222,Roxarsone,roxarsone,False,,True,231
+DRUG01223,Roxithromycin,roxithromycin,False,,True,736
+DRUG01224,Rucaparib phosphate,rucaparib,False,,True,193
+DRUG01225,Ruthenium,ruthenium,False,,True,1225
+DRUG01226,Rutin,rutin,False,DB01698,True,690
+DRUG01227,Ruxolitinib,ruxolitinib,False,DB08877,True,64
+DRUG01228,S-propranolol,s propranolol,False,,True,508
+DRUG01229,Salbutamol,salbutamol,False,,True,1286
+DRUG01230,Salsolinol,salsolinol,False,,True,1014
+DRUG01231,Sanguinarine,sanguinarine,False,,True,264
+DRUG01232,Santonin,santonin,False,,True,539
+DRUG01233,Saquinavir,saquinavir,False,,True,1074
+DRUG01234,Saracatinib,saracatinib,False,DB11805,True,313
+DRUG01235,SB-202190,sb 202190,False,,True,46
+DRUG01236,SB-203580,sb 203580,False,,True,683
+DRUG01237,SC-19220,sc 19220,False,,True,962
+DRUG01238,SC-560,sc 560,False,,True,1022
+DRUG01239,SC-58125,sc 58125,False,,True,293
+DRUG01240,Schizandrin A,schizandrin a,False,,True,452
+DRUG01241,Scopolamine,scopolamine,False,,True,242
+DRUG01242,Scopolamine N-oxide,scopolamine n oxide,False,,True,40
+DRUG01243,Scopoletin,scopoletin,False,,True,294
+DRUG01244,Scoulerine,scoulerine,False,,True,32
+DRUG01245,Scriptaid,scriptaid,False,,True,1351
+DRUG01246,Securinine,securinine,False,,True,236
+DRUG01247,Selegiline,selegiline,False,,True,474
+DRUG01248,Selumetinib,selumetinib,False,DB11689,True,576
+DRUG01249,Semustine,semustine,False,,True,673
+DRUG01250,Seneciphylline,seneciphylline,False,,True,1041
+DRUG01251,Serdemetan,serdemetan,False,DB12027,True,717
+DRUG01252,Serotonin,serotonin,False,,True,113
+DRUG01253,Sertaconazole,sertaconazole,False,,True,478
+DRUG01254,Sevoflurane,sevoflurane,False,DB01236,True,108
+DRUG01255,Silver Nanoparticles + Tamoxifen,silver nanoparticles tamoxifen,False,,False,-1
+DRUG01256,Simvastatin,simvastatin,False,DB00641,True,1156
+DRUG01257,Sinomenine,sinomenine,False,DB16892,True,98
+DRUG01258,Siop Treatment Protocol,siop treatment protocol,False,,False,-1
+DRUG01259,Sirolimus,sirolimus,False,DB00877,True,69
+DRUG01260,Sisomicin,sisomicin,False,,True,824
+DRUG01261,Skimmianine,skimmianine,False,,True,519
+DRUG01262,Sn-38,sn 38,False,,True,1026
+DRUG01263,Sodium phenylbutyrate,sodium phenylbutyrate,False,,True,512
+DRUG01264,Solamargine + Sorafenib,solamargine sorafenib,False,,False,-1
+DRUG01265,Solanine,solanine,False,,True,1250
+DRUG01266,Solasodine,solasodine,False,,True,691
+DRUG01267,Sorafenib,sorafenib,False,DB00398,True,708
+DRUG01268,Sotalol,sotalol,False,,True,1248
+DRUG01269,Sp600125,sp600125,False,,True,869
+DRUG01270,Sparteine,sparteine,False,,True,1188
+DRUG01271,Spiperone,spiperone,False,,True,554
+DRUG01272,Spiradoline,spiradoline,False,,True,612
+DRUG01273,Spironolactone,spironolactone,False,,True,215
+DRUG01274,SR-95531,sr 95531,False,,True,731
+DRUG01275,SR-95639A,sr 95639a,False,,True,855
+DRUG01276,Stanolone,stanolone,False,DB02901,True,523
+DRUG01277,Staurosporine,staurosporine,False,DB02010,True,906
+DRUG01278,Streptomycin,streptomycin,False,DB01082,True,860
+DRUG01279,Streptozocin,streptozocin,False,,True,971
+DRUG01280,Strophanthidin,strophanthidin,False,,True,171
+DRUG01281,Su11274,su11274,False,,True,43
+DRUG01282,Succinylsulfathiazole,succinylsulfathiazole,False,,True,655
+DRUG01283,Sulconazole,sulconazole,False,,True,1162
+DRUG01284,Sulfabenzamide,sulfabenzamide,False,,True,1255
+DRUG01285,Sulfadiazine,sulfadiazine,False,,True,719
+DRUG01286,Sulfadimethoxine,sulfadimethoxine,False,,True,120
+DRUG01287,Sulfadoxine,sulfadoxine,False,,True,1336
+DRUG01288,Sulfaguanidine,sulfaguanidine,False,,True,228
+DRUG01289,Sulfamerazine,sulfamerazine,False,,True,1277
+DRUG01290,Sulfameter,sulfameter,False,,True,484
+DRUG01291,Sulfamethazine,sulfamethazine,False,,True,792
+DRUG01292,Sulfamethoxazole,sulfamethoxazole,False,,True,256
+DRUG01293,Sulfamethoxypyridazine,sulfamethoxypyridazine,False,,True,339
+DRUG01294,Sulfamonomethoxine,sulfamonomethoxine,False,,True,298
+DRUG01295,Sulfanilamide,sulfanilamide,False,,True,180
+DRUG01296,Sulfaphenazole,sulfaphenazole,False,,True,887
+DRUG01297,Sulfapyridine,sulfapyridine,False,,True,162
+DRUG01298,Sulfaquinoxaline,sulfaquinoxaline,False,,True,805
+DRUG01299,Sulfasalazine,sulfasalazine,False,,True,260
+DRUG01300,Sulfathiazole,sulfathiazole,False,,True,268
+DRUG01301,Sulfinpyrazone,sulfinpyrazone,False,,True,1144
+DRUG01302,Sulfisoxazole,sulfisoxazole,False,,True,1232
+DRUG01303,Sulindac,sulindac,False,,True,443
+DRUG01304,Sulindac sulfide,sulindac sulfide,False,,True,1076
+DRUG01305,Sulmazole,sulmazole,False,,True,1350
+DRUG01306,Suloctidil,suloctidil,False,,True,856
+DRUG01307,Sulpiride,sulpiride,False,,True,715
+DRUG01308,Sunitinib,sunitinib,False,DB01268,True,1005
+DRUG01309,Suprofen,suprofen,False,,True,138
+DRUG01310,Suramin sodium,suramin,False,,True,369
+DRUG01311,Suxibuzone,suxibuzone,False,,True,1086
+DRUG01312,Synephrine,synephrine,False,,True,254
+DRUG01313,Syrosingopine,syrosingopine,False,,True,1106
+DRUG01314,Tacalcitol,tacalcitol,False,DB13689,True,692
+DRUG01315,Tacrine,tacrine,False,,True,774
+DRUG01316,Tacrolimus,tacrolimus,False,,True,514
+DRUG01317,Tae226,tae226,False,,True,743
+DRUG01318,Talampicillin,talampicillin,False,,True,646
+DRUG01319,Tamoxifen,tamoxifen,False,DB00675,True,758
+DRUG01320,Tamoxifen + Docetaxel,tamoxifen docetaxel,False,,False,-1
+DRUG01321,Tanespimycin,tanespimycin,False,DB05134,True,325
+DRUG01322,Taxane,taxane,False,,True,428
+DRUG01323,Taxane/Cisplatin/Fluorouracil,taxane cisplatin fluorouracil,False,,False,-1
+DRUG01324,Taxol,taxol,False,DB01229,True,1258
+DRUG01325,Telenzepine,telenzepine,False,,True,177
+DRUG01326,Temozolomide,temozolomide,False,DB00853,True,726
+DRUG01327,Temsirolimus,temsirolimus,False,DB06287,True,1321
+DRUG01328,Teniposide,teniposide,False,DB00444,True,333
+DRUG01329,Tenoxicam,tenoxicam,False,,True,653
+DRUG01330,Terazosin,terazosin,False,,True,219
+DRUG01331,Terbutaline,terbutaline,False,,True,248
+DRUG01332,Terconazole,terconazole,False,,True,465
+DRUG01333,Terfenadine,terfenadine,False,,True,1247
+DRUG01334,Terguride,terguride,False,,True,1004
+DRUG01335,Testosterone,testosterone,False,,True,454
+DRUG01336,Tetracaine,tetracaine,False,,True,1184
+DRUG01337,Tetracycline,tetracycline,False,,True,345
+DRUG01338,Tetraethylenepentamine,tetraethylenepentamine,False,,True,368
+DRUG01339,Tetrahydroalstonine,tetrahydroalstonine,False,,True,89
+DRUG01340,Tetrahydropalmatine,tetrahydropalmatine,False,DB12093,True,1194
+DRUG01341,Tetramisole,tetramisole,False,,True,388
+DRUG01342,Tetrandrine,tetrandrine,False,,True,1001
+DRUG01343,Tetraplatin,tetraplatin,False,,False,-1
+DRUG01344,Tetroquinone,tetroquinone,False,,True,299
+DRUG01345,Tetryzoline,tetryzoline,False,,True,346
+DRUG01346,Thalidomide,thalidomide,False,,True,879
+DRUG01347,Thapsigargin,thapsigargin,False,,True,807
+DRUG01348,Theobromine,theobromine,False,,True,651
+DRUG01349,Theophylline,theophylline,False,,True,993
+DRUG01350,Thiabendazole,thiabendazole,False,DB00730,True,661
+DRUG01351,Thiamphenicol,thiamphenicol,False,,True,818
+DRUG01352,Thiethylperazine,thiethylperazine,False,,True,606
+DRUG01353,Thiocolchicoside,thiocolchicoside,False,,True,194
+DRUG01354,Thioguanosine,thioguanosine,False,,True,990
+DRUG01355,Thioperamide,thioperamide,False,,True,426
+DRUG01356,Thioproperazine,thioproperazine,False,,True,1000
+DRUG01357,Thioridazine,thioridazine,False,,True,305
+DRUG01358,Thiostrepton,thiostrepton,False,,True,102
+DRUG01359,Tiapride,tiapride,False,,True,1345
+DRUG01360,Tiaprofenic acid,tiaprofenic acid,False,,True,592
+DRUG01361,Ticarcillin,ticarcillin,False,,True,672
+DRUG01362,Ticlopidine,ticlopidine,False,,True,192
+DRUG01363,Tiletamine,tiletamine,False,,True,466
+DRUG01364,Timolol,timolol,False,,True,998
+DRUG01365,Tinidazole,tinidazole,False,,True,262
+DRUG01366,Tioguanine,tioguanine,False,,True,853
+DRUG01367,Tipifarnib,tipifarnib,False,DB04960,True,986
+DRUG01368,Tiratricol,tiratricol,False,,True,29
+DRUG01369,Tivantinib,tivantinib,False,DB12200,True,143
+DRUG01370,Tnf-Related Apoptosis-Inducing Ligand,tnf related apoptosis inducing ligand,False,,False,-1
+DRUG01371,Tobramycin,tobramycin,False,,True,844
+DRUG01372,Tocainide,tocainide,False,,True,1061
+DRUG01373,Todralazine,todralazine,False,,True,23
+DRUG01374,Tolazamide,tolazamide,False,,True,1279
+DRUG01375,Tolazoline,tolazoline,False,,True,1131
+DRUG01376,Tolbutamide,tolbutamide,False,,True,411
+DRUG01377,Tolfenamic Acid,tolfenamic acid,False,,True,659
+DRUG01378,Tolmetin,tolmetin,False,,True,680
+DRUG01379,Tolnaftate,tolnaftate,False,,True,491
+DRUG01380,Tomelukast,tomelukast,False,,True,271
+DRUG01381,Tonzonium bromide,tonzonium bromide,False,,True,170
+DRUG01382,Topotecan,topotecan,True,DB01030,True,60
+DRUG01383,Topotecan Hydrochloride,topotecan,True,DB01030,False,-1
+DRUG01384,Torasemide,torasemide,False,,True,380
+DRUG01385,Tozasertib,tozasertib,False,,True,988
+DRUG01386,Tracazolate,tracazolate,False,,True,977
+DRUG01387,Trail,trail,False,,False,-1
+DRUG01388,Trail + R428,trail r428,False,,False,-1
+DRUG01389,Trametinib,trametinib,False,DB08911,True,602
+DRUG01390,Trametinib + Vemurafenib,trametinib vemurafenib,False,,False,-1
+DRUG01391,Tranexamic acid,tranexamic acid,False,,True,877
+DRUG01392,Tranylcypromine,tranylcypromine,False,,True,1013
+DRUG01393,Trapidil,trapidil,False,,True,471
+DRUG01394,Trastuzumab,trastuzumab,False,DB00072,False,-1
+DRUG01395,Trazodone,trazodone,False,,True,973
+DRUG01396,Tremorine,tremorine,False,,True,730
+DRUG01397,Tretinoin,tretinoin,False,DB00755,True,156
+DRUG01398,Triamcinolone,triamcinolone,False,,True,211
+DRUG01399,Triamterene,triamterene,False,,True,487
+DRUG01400,Tribenoside,tribenoside,False,,True,841
+DRUG01401,Trichlormethiazide,trichlormethiazide,False,,True,894
+DRUG01402,Trichostatin A,trichostatin a,False,DB04297,False,-1
+DRUG01403,Tridihexethyl,tridihexethyl,False,,True,682
+DRUG01404,Trifluoperazine,trifluoperazine,False,,True,1025
+DRUG01405,Triflupromazine,triflupromazine,False,,True,875
+DRUG01406,Trifluridine,trifluridine,False,,True,707
+DRUG01407,Triflusal,triflusal,False,,True,851
+DRUG01408,Trihexyphenidyl,trihexyphenidyl,False,,True,1165
+DRUG01409,Trimetazidine,trimetazidine,False,,True,1065
+DRUG01410,Trimethadione,trimethadione,False,,True,90
+DRUG01411,Trimethobenzamide,trimethobenzamide,False,,True,205
+DRUG01412,Trimethoprim,trimethoprim,False,,True,648
+DRUG01413,Trimethylcolchicinic acid,trimethylcolchicinic acid,False,,True,1008
+DRUG01414,Trimipramine,trimipramine,False,,True,1349
+DRUG01415,Trioxsalen,trioxsalen,False,,True,854
+DRUG01416,Triprolidine,triprolidine,False,,True,1129
+DRUG01417,Triptolide,triptolide,False,DB12025,True,15
+DRUG01418,Troglitazone,troglitazone,False,,True,870
+DRUG01419,Troleandomycin,troleandomycin,False,,True,1220
+DRUG01420,Trolox C,trolox c,False,,True,533
+DRUG01421,Tropicamide,tropicamide,False,,True,1051
+DRUG01422,Tropine,tropine,False,,True,670
+DRUG01423,Tubocurarine chloride,tubocurarine chloride,False,,True,1218
+DRUG01424,Tyrosine Kinase Inhibitors,tyrosine kinase inhibitors,False,,False,-1
+DRUG01425,Tyrphostin AG-1478,tyrphostin ag 1478,False,,True,238
+DRUG01426,Tyrphostin AG-825,tyrphostin ag 825,False,,True,989
+DRUG01427,U0126,u0126,False,,True,614
+DRUG01428,Ubenimex,ubenimex,False,DB03424,True,1191
+DRUG01429,Urapidil,urapidil,False,,True,475
+DRUG01430,Ursolic acid,ursolic acid,False,DB15588,True,1234
+DRUG01431,Ursolic Acid + Paclitaxel,ursolic acid paclitaxel,False,,False,-1
+DRUG01432,Valdecoxib,valdecoxib,False,,True,893
+DRUG01433,Valinomycin,valinomycin,False,,True,132
+DRUG01434,Valproic Acid,valproic acid,False,DB00313,True,575
+DRUG01435,Vancomycin,vancomycin,False,,True,122
+DRUG01436,Vandetanib,vandetanib,False,DB05294,True,882
+DRUG01437,Vanoxerine,vanoxerine,False,,True,1133
+DRUG01438,Veliparib,veliparib,False,DB07232,True,573
+DRUG01439,Velnacrine,velnacrine,False,,True,616
+DRUG01440,Vemurafenib,vemurafenib,False,DB08881,True,1160
+DRUG01441,Verapamil,verapamil,False,DB00661,True,580
+DRUG01442,Vidarabine,vidarabine,False,,True,374
+DRUG01443,Vigabatrin,vigabatrin,False,,True,826
+DRUG01444,Vinblastine,vinblastine,False,DB00570,True,481
+DRUG01445,Vincamine,vincamine,False,,True,303
+DRUG01446,Vincristine,vincristine,False,DB00541,True,3
+DRUG01447,Vincristine + Melatonin,vincristine melatonin,False,,False,-1
+DRUG01448,Vinorelbine,vinorelbine,False,DB00361,True,941
+DRUG01449,Vinpocetine,vinpocetine,False,,True,358
+DRUG01450,Viomycin,viomycin,False,,True,496
+DRUG01451,Vitexin,vitexin,False,,True,772
+DRUG01452,Vorinostat,vorinostat,False,DB02546,True,247
+DRUG01453,W-13,w 13,False,,True,47
+DRUG01454,Withaferin A,withaferin a,False,,True,85
+DRUG01455,Wortmannin,wortmannin,False,,True,1031
+DRUG01456,Xamoterol,xamoterol,False,,True,729
+DRUG01457,Xl765,xl765,False,DB05241,True,377
+DRUG01458,Xylazine,xylazine,False,,True,316
+DRUG01459,Xylometazoline,xylometazoline,False,,True,1310
+DRUG01460,Y15,y15,False,,True,866
+DRUG01461,Yk-4-279,yk 4 279,False,,True,865
+DRUG01462,Yohimbic acid,yohimbic acid,False,,True,1301
+DRUG01463,Yuanhuadine,yuanhuadine,False,,True,226
+DRUG01464,Z-Leu-leu-leu-al,z leu leu leu al,False,,True,135
+DRUG01465,Zalcitabine,zalcitabine,False,,True,361
+DRUG01466,Zaprinast,zaprinast,False,,True,483
+DRUG01467,Zardaverine,zardaverine,False,,True,639
+DRUG01468,Zidovudine,zidovudine,False,,True,1311
+DRUG01469,Zimelidine,zimelidine,False,,True,778
+DRUG01470,Zomepirac,zomepirac,False,,True,638
+DRUG01471,Zoxazolamine,zoxazolamine,False,,True,675
+DRUG01472,Zuclopenthixol,zuclopenthixol,False,,True,732
