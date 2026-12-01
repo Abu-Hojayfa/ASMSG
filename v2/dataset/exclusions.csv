@@ -1,0 +1,1397 @@
+entity,entity_type,source,n_rows,reason
+14q32 cluster,rna,HMDD v4.0,3,human miRNA cluster name (cluster membership: not an individual miRNA locus; excluded from locus-level edges)
+C19MC cluster,rna,HMDD v4.0,2,human miRNA cluster name (cluster membership: not an individual miRNA locus; excluded from locus-level edges)
+EBV-miR-BART1,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+EBV-miR-BART10,rna,HMDD v4.0,4,non-human miRNA prefix (not hsa)
+EBV-miR-BART11,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BART12,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BART13,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BART15,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BART16,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BART18,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BART19,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BART2,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BART22,rna,HMDD v4.0,5,non-human miRNA prefix (not hsa)
+EBV-miR-BART3,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BART4,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BART5,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+EBV-miR-BART6,rna,HMDD v4.0,6,non-human miRNA prefix (not hsa)
+EBV-miR-BART7,rna,HMDD v4.0,7,non-human miRNA prefix (not hsa)
+EBV-miR-BART8,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF1,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF1-1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF1-2,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF1-3,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF12-1,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF16-1,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-miR-BHRF19,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BART-22,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BART11,rna,HMDD v4.0,4,non-human miRNA prefix (not hsa)
+EBV-mir-BART12,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-mir-BART17,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+EBV-mir-BART2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BART4,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BART8,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BART9,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BHRF1-2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+EBV-mir-BHRF1-3,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+HBV-miR-3,rna,HMDD v4.0,5,non-human miRNA prefix (not hsa)
+HBV-miR-6,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+HCMV-miR-US33,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+Hcmv-miR-UL22A,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+bkv-miR-B1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+ebv-miR-BART14,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+ebv-miR-BHRF1-2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+ebv-miR-BHRF1-3,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-UL112,rna,HMDD v4.0,14,non-human miRNA prefix (not hsa)
+hcmv-miR-UL148D,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hcmv-miR-UL148d,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-UL22A,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-UL22a,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-UL36,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hcmv-miR-UL59,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-UL70,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-US22,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-US25-1,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hcmv-miR-US25-2,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+hcmv-miR-US29,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+hcmv-miR-US33,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hcmv-miR-US36,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-US4,rna,HMDD v4.0,4,non-human miRNA prefix (not hsa)
+hcmv-miR-US4-1,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hcmv-miR-US5,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-miR-US5-1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+hcmv-miR-US5-2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-mir-UL148D,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hcmv-mir-UL70,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hsa-let-7,rna,HMDD v4.0,142,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-let-7j,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-let-7m,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-0308,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-10,rna,HMDD v4.0,13,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1000,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-101a,rna,HMDD v4.0,20,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-101b,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-103,rna,HMDD v4.0,70,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-10391,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-10395,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-10396,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-105a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-106,rna,HMDD v4.0,13,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1072,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-10c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1118,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1165,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1169,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-118,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1181,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1187,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1192,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-12,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1201,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-12136,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-12200,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1225,rna,HMDD v4.0,28,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-122a,rna,HMDD v4.0,10,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1237,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1243p,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1244,rna,HMDD v4.0,8,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1245,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-12462,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1248,rna,HMDD v4.0,17,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-124a,rna,HMDD v4.0,31,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-124a-1,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-124a-2,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-124b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-125,rna,HMDD v4.0,31,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1254,rna,HMDD v4.0,19,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-125c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1260,rna,HMDD v4.0,10,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1268,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1269,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-126a,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273a,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273d,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273e,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273f,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1273g,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1274,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1274a,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1274b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1280,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1281a-2,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1285,rna,HMDD v4.0,20,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-128a,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-128b,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1290,rna,HMDD v4.0,73,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1291,rna,HMDD v4.0,22,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-129a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-129b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-13,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-130,rna,HMDD v4.0,18,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1300,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-133,rna,HMDD v4.0,59,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-133c,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-134-2p,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-134a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-135,rna,HMDD v4.0,26,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1381,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1388,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1388a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-13b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-14,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-142a,rna,HMDD v4.0,11,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-142b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-143a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-144a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-145-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-145a,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-146,rna,HMDD v4.0,69,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-14669,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-146a-1,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-146c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-147,rna,HMDD v4.0,16,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-148,rna,HMDD v4.0,34,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1486,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-149a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-14a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-15,rna,HMDD v4.0,38,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-151,rna,HMDD v4.0,21,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1523,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1525,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-155-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-156,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-156a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-156d,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-158,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-159,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-159a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-159b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-159c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-15a-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-160,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-160a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-161,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-162,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-164,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-164e,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-165,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-166,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-166a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-167,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-167a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-168,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-168b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-169,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1696,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-16a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-16b,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-171,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-171a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-171e,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-171f,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-171i,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-172,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-172a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-172b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1764,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1767,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1788,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1792,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-18,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-181,rna,HMDD v4.0,57,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1826,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-182a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-183c,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1849,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-184a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-185a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1868,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-186m,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1885,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-189,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-19,rna,HMDD v4.0,28,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-190,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1906,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-191a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-193,rna,HMDD v4.0,18,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-193b-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1941,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1949,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-194a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1953,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1954,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1956,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1959,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-195a,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-196,rna,HMDD v4.0,27,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-196c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1973,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1975,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1983,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-199,rna,HMDD v4.0,43,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-19a-2,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-1a,rna,HMDD v4.0,10,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2,rna,HMDD v4.0,18,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-20,rna,HMDD v4.0,80,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-200,rna,HMDD v4.0,87,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2008,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-201,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2016,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-203,rna,HMDD v4.0,155,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-205a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-205b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-205c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-206a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-206b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-207,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-208,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-210a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2118,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2119,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2128,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-212a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-213,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2137,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-216,rna,HMDD v4.0,11,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2182,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2187,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2188,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-218a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-219,rna,HMDD v4.0,37,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-219-1,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-219c,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-21b,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2208b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2213,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-222a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-223a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2285n,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-22a,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-23,rna,HMDD v4.0,36,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-23-2,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-230a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-233,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2337,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-234,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-235,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-23a-2,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-242,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2478,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-24a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-250,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-251,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-252,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-256,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-26,rna,HMDD v4.0,29,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-260,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-263b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-27,rna,HMDD v4.0,31,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-270,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2703,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-275,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-276,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2765,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-276a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-277,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-278,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-27d-1,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-28b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-29,rna,HMDD v4.0,197,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-290,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2904,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-291,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-2911,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-291a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-291b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-292,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-294,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-295,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-296a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-297b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-299a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-29a-1,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3,rna,HMDD v4.0,53,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-30,rna,HMDD v4.0,173,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3061,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3102,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3113,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3134a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3163,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-319,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-328a,rna,HMDD v4.0,11,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-32c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-33,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-34,rna,HMDD v4.0,66,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-340a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-344,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-344a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-347,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3470b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3473,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3473b,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3473f,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-348,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-35,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-350,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-351,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-355,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3551,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3596d,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-365,rna,HMDD v4.0,51,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-365-2,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3687,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-369a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-37,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-370c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-371,rna,HMDD v4.0,13,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-374,rna,HMDD v4.0,8,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-376,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-378,rna,HMDD v4.0,87,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-38,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-39,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-390,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3916,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3917,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3929,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-394,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3957,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-396g,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-397,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-398a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-3a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-40,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4036,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-403a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4057,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-408,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-408a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-411b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-42,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-42-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-423a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-428,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-43,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-430,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-430a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4331,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4332,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4334,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-434,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4374,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-43a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-44,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-441,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4417,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4419a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4419b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-44352,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-44438,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4444-2,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4456,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4459,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4461,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4472,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-447a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-449,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-450,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-451,rna,HMDD v4.0,118,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4532,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4561,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-457b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-460a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-46146,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-462,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-463,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-465,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4666,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466b,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466d,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466f,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466g,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-466h,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-467,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-467a,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-467b,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-467c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-467f,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-468,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-46a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-470,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-471,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-473,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4751,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-476a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-477,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4792,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4805,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4813,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-482,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-482a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-482bd,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-482d,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4833,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-486a,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-487,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4885,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-496a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-497b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-499,rna,HMDD v4.0,105,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-499c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4a,rna,HMDD v4.0,8,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-4b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-500,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5021,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5095,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5096,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5099,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-51,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5112,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5120,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5128,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-513,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-514,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-514-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-514-2,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5144,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-516,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-517,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-518,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-519,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-520,rna,HMDD v4.0,12,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-528,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-529b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-53,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-535,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-540,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-544,rna,HMDD v4.0,11,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-547,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-548,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5484,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5487,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5493,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-550,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-550-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-551,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-554a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-558,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-56,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-5627,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-566,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-567,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-584j,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6024,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6026,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-607,rna,HMDD v4.0,26,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6087,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-61,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6153,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-615a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-62,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-620,rna,HMDD v4.0,12,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6238,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6245,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6300,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6315,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6321,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6322,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6324,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6325,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-642,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-644,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-65,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6556,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-66,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6615,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-663,rna,HMDD v4.0,25,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6631,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-663a,rna,HMDD v4.0,30,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-663b,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-664,rna,HMDD v4.0,14,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-664-2,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6653,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-667,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-669,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-669a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-669c,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-669m,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6715,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-672,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6723,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6728,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-673,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-674,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6765,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-677,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6780,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6789,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-679,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6791,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6803,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-682,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-686,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-687,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-690,rna,HMDD v4.0,12,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6918,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6924,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6931,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6938,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6979,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-6994,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-70,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-700,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7001,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7002,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-701,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7010,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7013,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-702,rna,HMDD v4.0,6,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-703,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-705,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-706,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7062,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-708a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-709,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7093,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-71,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-710,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7110,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7116,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-712,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7122a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7134,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-714,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7145,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-715,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7167,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-71a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-72,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-720,rna,HMDD v4.0,7,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-721,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7212,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7218,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7219,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7223,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7235,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7239,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7240,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-726,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-731,rna,HMDD v4.0,8,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-735,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-740,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-741,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-742,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-743a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7484-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-74a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-74b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-75,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-750,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-750-1,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-76,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7641,rna,HMDD v4.0,10,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7670,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-768,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7682,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7684,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7694,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7695,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-77,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-78,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-786,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-79,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7a,rna,HMDD v4.0,23,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7b,rna,HMDD v4.0,9,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7e,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7g,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-7k,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8,rna,HMDD v4.0,3,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-801,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-81,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8112,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8114,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-812,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8159,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8485,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-85,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-87,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-872,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-873a,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-879,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-881,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-882,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-886,rna,HMDD v4.0,5,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8881,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-891,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-8b,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-9119,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-92,rna,HMDD v4.0,15,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-923,rna,HMDD v4.0,4,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-92d,rna,HMDD v4.0,2,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-93a,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-9501,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-97,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-975,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-9840,rna,HMDD v4.0,1,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-99,rna,HMDD v4.0,10,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsa-mir-9a,rna,HMDD v4.0,13,human precursor with no mature product in miRBase hsa.gff3 v23.1 (unmapped; no edge emitted)
+hsv-miR-H1,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hsv1-miR-H1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+hsv1-miR-H18,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+hsv1-miR-H7,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hsv1-miR-H9,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+hsv2-miR-H19,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+hsv2-miR-H9,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-K10b,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-K12-1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+kshv-miR-K12-11,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+kshv-miR-K12-12,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+kshv-miR-K12-4,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-K9,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-k12-1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+kshv-miR-k12-11,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-k12-2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-k12-4,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-miR-k12-8,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-mir-K12-1,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-mir-K2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-mir-K5,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-mir-M4,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+kshv-mir-k12-1,rna,HMDD v4.0,2,non-human miRNA prefix (not hsa)
+mdv1-miR-M10,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+mdv1-miR-M2,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+mdv1-miR-M3,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+mdv1-miR-M4,rna,HMDD v4.0,3,non-human miRNA prefix (not hsa)
+mdv1-miR-M8,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+mdv1-miR-M9,rna,HMDD v4.0,1,non-human miRNA prefix (not hsa)
+2610035D17Rik-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AC009975.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AC012668,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+ADAMTS9-AS2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AFAP1-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AK001058,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AK087124,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AK12348,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+AK137033,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+AL390243.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+AU020206-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Acr,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Airn,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Atxn2l-203,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Blnc1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+CAIF,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+CASC2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+CASC9,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+CEBPA-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+CHARR,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+CHRF,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+CIRPIL,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+CTBP1-AS2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Cdc14a,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Cenpm-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Cfast,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Chrnb2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Crnde,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Mus musculus
+D830024N08Rik-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+DATOC-1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+DGCR5,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+DLX6-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Dleu2-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Dubr-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+ENSRNOT00000001712,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000014917,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000048692,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000054495.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000054583.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000065561,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ENSRNOT00000083823.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+FGD5‑AS1/microRNA‑133a‑3p,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+FGF14-AS2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+FOXD3-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Fendrr,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Firre,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Firre,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Foxp1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Fscn1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Ftx,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gabarapl2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gas5,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),11,non-human species: Mus musculus
+Gas5,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Rattus norvegicus
+Gm10435-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gm12431,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gm12610,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),6,non-human species: Mus musculus
+Gm14320,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gm16638-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gm16793-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Gm9795,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+H19,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),14,non-human species: Mus musculus
+H19,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),5,non-human species: Rattus norvegicus
+H20,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+HAGLR,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+HCG18,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+HIF1A-AS2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+HOTAIR,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+HOXA11-AS,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+HOXBLINC,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+HULC,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+HULC,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Hipk3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Hotair,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),9,non-human species: Mus musculus
+Hotairm1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Hotairm1-203,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Hoxb3os,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Hpx-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ICR,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Irag2-208,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+JHDM1D-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+KCNA2-AS,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Kcnq1ot1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Mus musculus
+Klf10-205,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LINC00152,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC00158,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LINC00461,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC00472,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC00473,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LINC00657,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC00943,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC00961/SPAAR,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LINC01006,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC01088,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LINC01116,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LINC01197,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000009,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000479,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000480,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000827,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_000898,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LNC_001072,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC100911498,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LOC100911717,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LOC100912373,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC101928134,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC102549714,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC102550137,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC103691771,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC103692016,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LOC103693125,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LUCAT1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Leat1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Lnc-UCA1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LncRNA-5657,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LncRNA-6395,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LncRNA-ZXF1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+LncRNA4344,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LncRNAAirsci,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+LncRNAMORT,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+MALAT1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),5,non-human species: Rattus norvegicus
+MBLN1-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+MBNL1-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+MIR600HG,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+MNX1‑AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+MRAK050699,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+MSTRG.81401,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+MSTRG.91634.7,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Malat1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),18,non-human species: Mus musculus
+Mdrl,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Meg3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),6,non-human species: Mus musculus
+Meg3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Rattus norvegicus
+Miat,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),6,non-human species: Mus musculus
+Miat,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Rattus norvegicus
+Mir155hg,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Mir22hg,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Mir22hg-202,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Mirt2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NEAT1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Rattus norvegicus
+NKILA,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+NKILA,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONHSAG053901,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+NONRATG019935.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT001412.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT002987.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT006104.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT007865.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT009275.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Rattus norvegicus
+NONRATT009769.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT009773.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT011539.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT011944.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT015512.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT016740.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT017365.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT018084.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT022710.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT026300.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT029573.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+NONRATT030230.2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Neat1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),19,non-human species: Mus musculus
+Norad,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Nron,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+OIP5-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Oip5-as1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Oprm1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Or5ac15-201,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+PAINT,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+PCA3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+PCAT19,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+PFL,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+POTEH-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Peg10,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Plat,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Platr4,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Postn,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Ppp2r2b-206,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Ptgs2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Ptn-dt,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Pvt1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Pvt1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Rattus norvegicus
+RMST,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Risa,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Rmrp,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Rpph1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+SNHG7,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+SRA,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Slc40a1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Slco3a1-206,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Snhg1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),5,non-human species: Mus musculus
+Snhg12,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Snhg14,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),4,non-human species: Mus musculus
+Snhg15,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Snhg15-204,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Snhg16,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Snhg20,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Snhg3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Snhg5,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Snhg6,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Snhg7,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TALNEC2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC0500000412.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC0500000822.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC0600002382.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC0X00002558.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC1400000740.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC1500001682.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC1500001722.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC1700000139.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TC1700001922.mm.1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+TCONS_00019174,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+TCONS_00041002,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+THRIL,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Mus musculus
+TM1-3P,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+TP73-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+TapSAKI,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Trp53cor1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Ttc39aos1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+Tug1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),9,non-human species: Mus musculus
+Tug1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Rattus norvegicus
+U90926,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+UCA1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),3,non-human species: Mus musculus
+VMA21,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+XLOC_000322,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_000409,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_001350,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_002938,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_003353,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_003359,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_005361,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_005533,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_006315,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_007735,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_014961,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_017727,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_020366,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_022497,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_023394,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_024429,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_026236,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XLOC_026492,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Oryctolagus cuniculus
+XR_344474,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+XR_590196,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+XR_596701,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+XR_600374,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+Xist,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),4,non-human species: Mus musculus
+Xist,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),4,non-human species: Rattus norvegicus
+ZEB1-AS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+ZFAS1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+Zfas1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),4,non-human species: Mus musculus
+circARF3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circARHGAP12,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circCERS6,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circCSNK1G1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circDLGAP4,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circDYM,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circDcbld1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circEsyt2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circFBXW4,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circFOXO3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circFndc3b,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circGSE1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circGTF2I,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circHECTD3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circHIPK3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),5,non-human species: Mus musculus
+circHIPK3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circHelz,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circITCH,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circITGB1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circMAPK1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circNFIX,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circNfix,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circPAN3,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circPTPN12,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circPank1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circPrkcsh,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circSAMD4A,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circSLC8A1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circSirt1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circSlc7a11,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circSlc8a1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circTLK1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),2,non-human species: Mus musculus
+circTYW1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+circUCK2,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+circWHSC1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+fantom3_E230007F07,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0001361,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_000166,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0001859,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0003091,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0004381,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0005075,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0005379,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0007142,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0008068,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_001839,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0023028,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0026344,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0031672,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0044226,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0044235,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0046264,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0054633,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0057558,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0058058,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0060745,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+hsa_circ_0067835,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_0075932,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+hsa_circ_15698,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+lnc-Chaer,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+lnc-NEAT1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+lncCIRBIL,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+lncRNA93358,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+lncRNASNHG1,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001058,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001295,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001352,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001379,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001747,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0001770,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_0005019,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_002573,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_004355,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_004372,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_006860,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_007438,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_007784,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_008009,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_008234,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_011180,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_011865,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_012082,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_012434,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_014393,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_014815,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_016108,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_18971,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_19159,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_19175,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_19241,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_19534,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_20332,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_21453,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_21454,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_21487,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_22265,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_22546,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_22646,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_24234,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_25277,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_25930,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_26096,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_28028,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_28143,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_28144,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_29319,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_29948,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_29980,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_29981,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_30196,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_30398,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_31317,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_31992,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_32628,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_33363,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_34829,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_35127,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_36065,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_36832,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_37328,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_37492,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_39099,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_39100,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_39101,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_39830,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_39832,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_40141,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_40299,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_40509,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_41990,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_41991,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_43913,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_45155,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+mmu_circ_45453,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0000137,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0000517,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0000999,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0001305,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0001472,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0001482,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0001874,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002035,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002115,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002263,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002430,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002569,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002612,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0002971,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0003100,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0003587,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_0003626,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_000370,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_000430,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_001586,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_002576,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_011355,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_012200,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_013547,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_014536,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_015779,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_018104,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_018711,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_022010,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_028696,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_052619,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_056205,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_058403,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_061645,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_063340,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_065910,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+novel_circ_066322,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_0005304,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_0005506,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_0005818,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_0009197,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_0009301,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_001430,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_004782,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_005098,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_006869,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_008646,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+rno_circ_011054,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+rno_circ_012556,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+uc.187,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Mus musculus
+uc.48+,rna,LncRNADisease (version unverified: repo docs say v2.0; file structure consistent with v3.0),1,non-human species: Rattus norvegicus
+bta-miR-132,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'bta' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+bta-miR-181c,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'bta' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+cgr-miR-1285,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'cgr' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART13-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART14-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART16,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART18-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART20-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BART3-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BHRF1-2-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ebv-miR-BHRF1-3,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'ebv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ggo-miR-345,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ggo' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ggo-miR-92b,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ggo' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hcmv-miR-UL70-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hcmv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hcmv-miR-US25-1-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hcmv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hcmv-mir-US25-2,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hcmv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hcmv-mir-Us25-1,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hcmv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv1-miR-H6-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv1' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H19,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H24,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H25,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H7-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H7-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+hsv2-miR-H9-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'hsv2' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-10a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-10a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-12-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-3-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-4-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+kshv-miR-K12-5-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'kshv' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-let-7a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-let-7c-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-100-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-103-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-106b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-107-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-122-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-125a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-125b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-128-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-132-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-134-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-135b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-137-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-143-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-145a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-146a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-152-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-155-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-15a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-15b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-16-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-17-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-181a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-181b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-182-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-185-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-1983,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-199a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-19a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-200b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-200c-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-205-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-206-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-20a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-20b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-210-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-217-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-218-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-21a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-22-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-222-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-223-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-224-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-23a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-23b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-24-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-25-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-27a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-27b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-297a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-29b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-29c-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-302d-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-30a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-30d-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-322-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-338-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-34a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-374b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-375-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-449a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-489-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-491-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-494-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-592-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-653-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-671-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-744-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-7a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-9-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-93-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-miR-96-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-mir-1983-p5,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+mmu-mir-6240-p5,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'mmu' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+novel-mir-451,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'novel' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+novel-mir-67,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'novel' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+novel-mir-9,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'novel' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ppy-miR-1269,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ppy' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+pxy-miR-2a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'pxy' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+pxy-miR-8495-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'pxy' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+pxy-miR-9b-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'pxy' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+pxy-miR-9b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'pxy' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-let-7a-2-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-10a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-124-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-143-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-145-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-146a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-16-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-196a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-218a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-219a-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-23a-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-26b-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-338-3p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-miR-485-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),0,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-mir-301a,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+rno-mir-93,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'rno' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ssc-miR-1285-p3,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ssc' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ssc-mir-1285-p3,rna,dataset-v2 node universe (feature-table backfill / association symbols),4,"non-hsa miRNA species prefix 'ssc' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+ssc-mir-1285-p5,rna,dataset-v2 node universe (feature-table backfill / association symbols),2,"non-hsa miRNA species prefix 'ssc' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+sv40-miR-S1-5p,rna,dataset-v2 node universe (feature-table backfill / association symbols),1,"non-hsa miRNA species prefix 'sv40' (not human); excluded from human-only primary release, kept in non-human supplementary files"
+H19,rna,ncRNADrug DR_Curated,2,non-human species: Rattus norvegicus
+HOTAIR,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+MAGI2-AS3,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+MALAT1,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus
+MEG3,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+NCYM,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+PCAT-1,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+PCGEM1,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+XIST,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+circKDM4C,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+circMYBL2,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+hsa-miR-1-3p,rna,ncRNADrug DR_Curated,1,non-human species: Tetranychus cinnabarinus
+hsa-miR-149-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+hsa-miR-2b-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+hsa-miR-92a-3p,rna,ncRNADrug DR_Curated,1,non-human species: Culex pipiens pallens
+mmu-let-7a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-let-7c-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-let-7e,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-100-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-101,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-103-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-106b-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-107-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-1204,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-122-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-125a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-125b-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-128-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-129-5p,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+mmu-miR-134-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-135b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-137-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-143-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-145a-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-152-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-155-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-15a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-15b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-16-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-17-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-17-92,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-181,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-181a-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-181b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-182-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-185-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-19,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-199a-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-199b,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-19a-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-200b-3p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-200c-3p,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+mmu-miR-205-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-206-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-20a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-20b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-210-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-217-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-218-5p,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+mmu-miR-21a-5p,rna,ncRNADrug DR_Curated,13,non-human species: Mus musculus
+mmu-miR-22-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-222-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-223-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-224-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-23a-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-23b-3p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-24-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-25-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-27a-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-27b-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-29,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-297a-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-29b-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-29c-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-302d-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-30a-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-30d-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-322-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-338-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-34a-5p,rna,ncRNADrug DR_Curated,5,non-human species: Mus musculus
+mmu-miR-374a,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-374b-5p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-375-3p,rna,ncRNADrug DR_Curated,3,non-human species: Mus musculus
+mmu-miR-425,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-449a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-451a,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-468-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-483,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-484,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-487a,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-489-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-491-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-494-3p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-506,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+mmu-miR-508,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+mmu-miR-520d-3p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-548b,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-587,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-592-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-634,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-642,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-653-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-671-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-703,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-744-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-7a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-9-5p,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-miR-93-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-miR-96-5p,rna,ncRNADrug DR_Curated,1,non-human species: Mus musculus
+mmu-mir-126a,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-mir-142a,rna,ncRNADrug DR_Curated,2,non-human species: Mus musculus
+mmu-mir-193a,rna,ncRNADrug DR_Curated,4,non-human species: Mus musculus
+pxy-let-7-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-100-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-11-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-1175-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-13b-3p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-14b-5p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-184,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-274,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-2756,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-278-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-278-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-282-5p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-283,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-2a-3p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-2b,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-308,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-316-5p,rna,ncRNADrug DR_Curated,3,non-human species: Plutella xylostella
+pxy-miR-317-3p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-3338-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-71-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-8495-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-8509,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-92b-3p,rna,ncRNADrug DR_Curated,2,non-human species: Plutella xylostella
+pxy-miR-970-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-9b-3p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-9b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+pxy-miR-iab-4-5p,rna,ncRNADrug DR_Curated,1,non-human species: Plutella xylostella
+rno-let-7a-2-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-10a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-124-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-143-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-145-5p,rna,ncRNADrug DR_Curated,2,non-human species: Rattus norvegicus
+rno-miR-146a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-16-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-196a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-218a-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-219a-5p,rna,ncRNADrug DR_Curated,2,non-human species: Rattus norvegicus 
+rno-miR-23a-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-26b-5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-338-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-365-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus
+rno-miR-365-3p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-485-5p,rna,ncRNADrug DR_Curated,4,non-human species: Rattus norvegicus 
+rno-miR-665,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR-837,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus 
+rno-miR‐139‐5p,rna,ncRNADrug DR_Curated,1,non-human species: Rattus norvegicus

@@ -1,0 +1,29 @@
+review_type,normalised_key,raw_forms,action
+same_normalised_key_multiple_raw_forms,acute kidney injury,Acute  Kidney Injury; Acute Kidney Injury,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,aortic valve disease,Aortic Valve Disease; aortic valve disease,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,arteriosclerosis obliterans,Arteriosclerosis Obliterans; Arteriosclerosis Obliterans,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,bronchopulmonary dysplasia,Bronchopulmonary Dysplasia; bronchopulmonary dysplasia,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,choriocarcinoma,Choriocarcinoma; choriocarcinoma,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,chronic kidney disease,Chronic  Kidney Disease; Chronic Kidney   Disease,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,chronic pelvic pain syndrome,Chronic   Pelvic Pain Syndrome; Chronic Pelvic Pain Syndrome,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,chronic rhinosinusitis with nasal polyps,Chronic  Rhinosinusitis With Nasal Polyps; Chronic Rhinosinusitis With Nasal  Polyps; Chronic Rhinosinusitis With Nasal Polyps,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,cleft lip,Cleft Lip; Cleft Lip,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,colitis ulcerative,"Colitis, Ulcerative; Colitis, Ulcerative",kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,colorectal adenocarcinoma,Colorectal   Adenocarcinoma; colorectal adenocarcinoma,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,coronary artery disease,Coronary Artery  Disease; Coronary Artery Disease,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,diabetic retinopathy,Diabetic  Retinopathy; Diabetic Retinopathy; diabetic retinopathy,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,glioblastoma,Glioblastoma; glioblastoma,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,gluteal muscle contracture,Gluteal Muscle   Contracture; Gluteal Muscle Contracture,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,hemorrhagic fever with renal syndrome,Hemorrhagic Fever With Renal Syndrome; Hemorrhagic Fever with Renal Syndrome,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,intracranial aneurysm,Intracranial  Aneurysm; Intracranial Aneurysm,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,lumbar disc herniation,Lumbar Disc   Herniation; Lumbar Disc Herniation,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,metabolic associated fatty liver disease,Metabolic Associated Fatty Liver  Disease; Metabolic-Associated Fatty Liver Disease,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,metabolic syndrome,Metabolic  Syndrome; Metabolic Syndrome,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,muscular atrophy spinal,"Muscular Atrophy, Spinal; Muscular Atrophy, Spinal",kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,nasopharyngeal carcinoma,Nasopharyngeal Carcinoma; Nasopharyngeal carcinoma,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,neointimal hyperplasia,Neointimal   Hyperplasia; Neointimal Hyperplasia,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,papillomavirus infections,Papillomavirus Infections; Papillomavirus Infections,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,peripartum cardiomyopathy,Peripartum Cardiomyopathy; peripartum cardiomyopathy,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,pneumonia,Pneumonia; pneumonia,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,primary ovarian insufficiency,Primary Ovarian Insufficiency; primary ovarian insufficiency,kept as ONE disease node (identical after canonicalisation); raw forms preserved
+same_normalised_key_multiple_raw_forms,rheumatic heart disease,Rheumatic Heart Disease; rheumatic heart disease,kept as ONE disease node (identical after canonicalisation); raw forms preserved

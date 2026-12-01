@@ -1,0 +1,6 @@
+review_type,base_name,members,action
+salt_or_form_group_candidate_DO_NOT_MERGE,doxorubicin,Doxorubicin; Doxorubicin Hydrochloride,all kept as separate drug nodes; group flag only
+salt_or_form_group_candidate_DO_NOT_MERGE,epirubicin,Epirubicin; Epirubicin Hydrochloride,all kept as separate drug nodes; group flag only
+salt_or_form_group_candidate_DO_NOT_MERGE,imatinib,Imatinib; Imatinib Mesylate,all kept as separate drug nodes; group flag only
+salt_or_form_group_candidate_DO_NOT_MERGE,isoprenaline,(+)-isoprenaline; (-)-isoprenaline,all kept as separate drug nodes; group flag only
+salt_or_form_group_candidate_DO_NOT_MERGE,topotecan,Topotecan; Topotecan Hydrochloride,all kept as separate drug nodes; group flag only

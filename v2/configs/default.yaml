@@ -1,0 +1,26 @@
+# ASMSG v2 default config
+seed_note: "seeds loop below; every seed re-splits and re-trains"
+seeds: [42, 43, 44]
+epochs: 100
+patience: 15
+hidden: 128
+dropout: 0.3
+lr: 0.005
+weight_decay: 0.0001
+# regime: random (= transductive, nodes seen in training) | cold_rna | cold_disease
+regime: random
+val_frac: 0.1
+test_frac: 0.1
+# negative sampling: strategy uniform|degree, ratio = negatives per positive
+neg_strategy: uniform
+neg_ratio: 1
+# optional model flags (off by default; see asmsg_model_v2.py)
+ssl: false
+ssl_weight: 0.1
+gated_fusion: false
+# disease_dim: enforced by train.py against the graph's disease features,
+#   and passed to the builder in --synthetic mode (M6: wired, not dead)
+disease_dim: 128
+# data_seed: seed for the synthetic graph build in train.py --synthetic mode
+#   (M6: wired, not dead). Per-run training randomness uses `seeds` above.
+data_seed: 42

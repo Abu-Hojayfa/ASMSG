@@ -1,0 +1,10 @@
+# Pinned to the versions actually tested in the sandbox (CPU, Python 3.12)
+# Install torch CPU first:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torch-geometric==2.8.1
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1
+PyYAML==6.0.4
+openpyxl==3.1.5

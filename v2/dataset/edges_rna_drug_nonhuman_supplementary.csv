@@ -1,0 +1,63 @@
+edge_id,rna_id,rna_name,drug_id,drug_name,phenotype_effect,phenotype_diseases,conditions,pmid_list,n_evidence_rows,source,source_rna_name,mapping_type,locus_ambiguous,arm_ambiguous
+SRDr000000,NRNA00000,bta-miR-132,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,bta-miR-132,direct_symbol_nonhuman,False,False
+SRDr000001,NRNA00000,bta-miR-132,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,bta-miR-132,direct_symbol_nonhuman,False,False
+SRDr000002,NRNA00001,bta-miR-181c,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,bta-miR-181c,direct_symbol_nonhuman,False,False
+SRDr000003,NRNA00001,bta-miR-181c,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,bta-miR-181c,direct_symbol_nonhuman,False,False
+SRDr000004,NRNA00002,cgr-miR-1285,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,cgr-miR-1285,direct_symbol_nonhuman,False,False
+SRDr000005,NRNA00002,cgr-miR-1285,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,cgr-miR-1285,direct_symbol_nonhuman,False,False
+SRDr000006,NRNA00003,ebv-miR-BART13-3p,DRUG00711,Imatinib,resistant,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,ebv-miR-BART13-3p,direct_symbol_nonhuman,False,False
+SRDr000007,NRNA00003,ebv-miR-BART13-3p,DRUG00873,Methotrexate,resistant,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,ebv-miR-BART13-3p,direct_symbol_nonhuman,False,False
+SRDr000008,NRNA00004,ebv-miR-BART14-5p,DRUG00521,Erlotinib,sensitive,Non-Small Cell Lung Cancer,tissue,29179454,1,ncRNADrug DR_Curated,ebv-miR-BART14-5p,direct_symbol_nonhuman,False,False
+SRDr000009,NRNA00004,ebv-miR-BART14-5p,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,tissue,29179454,1,ncRNADrug DR_Curated,ebv-miR-BART14-5p,direct_symbol_nonhuman,False,False
+SRDr000010,NRNA00005,ebv-miR-BART16,DRUG01319,Tamoxifen,sensitive,Breast Cancer,"cell line (MCF-7, LY2)",21955614,1,ncRNADrug DR_Curated,ebv-miR-BART16,direct_symbol_nonhuman,False,False
+SRDr000011,NRNA00006,ebv-miR-BART18-3p,DRUG00711,Imatinib,resistant,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,ebv-miR-BART18-3p,direct_symbol_nonhuman,False,False
+SRDr000012,NRNA00007,ebv-miR-BART20-5p,DRUG00873,Methotrexate,resistant,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,ebv-miR-BART20-5p,direct_symbol_nonhuman,False,False
+SRDr000013,NRNA00008,ebv-miR-BART3-3p,DRUG00479,Doxorubicin,resistant,Chronic Myelogenous Leukemia,cell line (K562),27527856,1,ncRNADrug DR_Curated,ebv-miR-BART3-3p,direct_symbol_nonhuman,False,False
+SRDr000014,NRNA00009,ebv-miR-BHRF1-2-5p,DRUG00873,Methotrexate,sensitive,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,ebv-miR-BHRF1-2-5p,direct_symbol_nonhuman,False,False
+SRDr000015,NRNA00010,ebv-miR-BHRF1-3,DRUG00873,Methotrexate,resistant,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,ebv-miR-BHRF1-3,direct_symbol_nonhuman,False,False
+SRDr000016,NRNA00011,ggo-miR-345,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ggo-miR-345,direct_symbol_nonhuman,False,False
+SRDr000017,NRNA00011,ggo-miR-345,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ggo-miR-345,direct_symbol_nonhuman,False,False
+SRDr000018,NRNA00012,ggo-miR-92b,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ggo-miR-92b,direct_symbol_nonhuman,False,False
+SRDr000019,NRNA00012,ggo-miR-92b,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ggo-miR-92b,direct_symbol_nonhuman,False,False
+SRDr000020,NRNA00013,hcmv-miR-UL70-5p,DRUG00873,Methotrexate,sensitive,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,hcmv-miR-UL70-5p,direct_symbol_nonhuman,False,False
+SRDr000021,NRNA00014,hcmv-miR-US25-1-3p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,hcmv-miR-US25-1-3p,direct_symbol_nonhuman,False,False
+SRDr000022,NRNA00015,hcmv-mir-US25-2,DRUG01326,Temozolomide,resistant,Glioblastoma,"cell line (U251MG, U251R, U87MG, M059K, M059J)",20444541,1,ncRNADrug DR_Curated,hcmv-mir-US25-2,direct_symbol_nonhuman,False,False
+SRDr000023,NRNA00016,hcmv-mir-Us25-1,DRUG00873,Methotrexate,sensitive,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,hcmv-mir-Us25-1,direct_symbol_nonhuman,False,False
+SRDr000024,NRNA00017,hsv1-miR-H6-3p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,hsv1-miR-H6-3p,direct_symbol_nonhuman,False,False
+SRDr000025,NRNA00018,hsv2-miR-H19,DRUG00521,Erlotinib,sensitive,Non-Small Cell Lung Cancer,tissue,29179454,1,ncRNADrug DR_Curated,hsv2-miR-H19,direct_symbol_nonhuman,False,False
+SRDr000026,NRNA00018,hsv2-miR-H19,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,tissue,29179454,1,ncRNADrug DR_Curated,hsv2-miR-H19,direct_symbol_nonhuman,False,False
+SRDr000027,NRNA00019,hsv2-miR-H24,DRUG01034,Palbociclib,resistant,Breast Cancer,cell line (T47D),30840889,1,ncRNADrug DR_Curated,hsv2-miR-H24,direct_symbol_nonhuman,False,False
+SRDr000028,NRNA00020,hsv2-miR-H25,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,hsv2-miR-H25,direct_symbol_nonhuman,False,False
+SRDr000029,NRNA00021,hsv2-miR-H7-3p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,hsv2-miR-H7-3p,direct_symbol_nonhuman,False,False
+SRDr000030,NRNA00022,hsv2-miR-H7-5p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,hsv2-miR-H7-5p,direct_symbol_nonhuman,False,False
+SRDr000031,NRNA00023,hsv2-miR-H9-3p,DRUG01034,Palbociclib,sensitive,Breast Cancer,cell line (T47D),30840889,1,ncRNADrug DR_Curated,hsv2-miR-H9-3p,direct_symbol_nonhuman,False,False
+SRDr000032,NRNA00024,kshv-miR-K12-10a-3p,DRUG00873,Methotrexate,sensitive,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,kshv-miR-K12-10a-3p,direct_symbol_nonhuman,False,False
+SRDr000033,NRNA00025,kshv-miR-K12-10a-5p,DRUG00479,Doxorubicin,resistant,Chronic Myelogenous Leukemia,cell line (K562),27527856,1,ncRNADrug DR_Curated,kshv-miR-K12-10a-5p,direct_symbol_nonhuman,False,False
+SRDr000034,NRNA00026,kshv-miR-K12-12-5p,DRUG00479,Doxorubicin,sensitive,Chronic Myelogenous Leukemia,cell line (K562),27527856,1,ncRNADrug DR_Curated,kshv-miR-K12-12-5p,direct_symbol_nonhuman,False,False
+SRDr000035,NRNA00027,kshv-miR-K12-3-5p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,kshv-miR-K12-3-5p,direct_symbol_nonhuman,False,False
+SRDr000036,NRNA00028,kshv-miR-K12-4-5p,DRUG00873,Methotrexate,sensitive,Colorectal Adenocarcinoma,cell line (HT-29),31853309,1,ncRNADrug DR_Curated,kshv-miR-K12-4-5p,direct_symbol_nonhuman,False,False
+SRDr000037,NRNA00029,kshv-miR-K12-5-5p,DRUG00711,Imatinib,resistant,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,kshv-miR-K12-5-5p,direct_symbol_nonhuman,False,False
+SRDr000038,NRNA00040,mmu-miR-132-5p,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-132-5p,direct_symbol_nonhuman,False,False
+SRDr000039,NRNA00040,mmu-miR-132-5p,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-132-5p,direct_symbol_nonhuman,False,False
+SRDr000040,NRNA00046,mmu-miR-146a-5p,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-146a-5p,direct_symbol_nonhuman,False,False
+SRDr000041,NRNA00046,mmu-miR-146a-5p,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-146a-5p,direct_symbol_nonhuman,False,False
+SRDr000042,NRNA00057,mmu-miR-1983,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-1983,direct_symbol_nonhuman,False,False
+SRDr000043,NRNA00057,mmu-miR-1983,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-miR-1983,direct_symbol_nonhuman,False,False
+SRDr000044,NRNA00103,mmu-mir-1983-p5,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-mir-1983-p5,direct_symbol_nonhuman,False,False
+SRDr000045,NRNA00103,mmu-mir-1983-p5,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-mir-1983-p5,direct_symbol_nonhuman,False,False
+SRDr000046,NRNA00104,mmu-mir-6240-p5,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-mir-6240-p5,direct_symbol_nonhuman,False,False
+SRDr000047,NRNA00104,mmu-mir-6240-p5,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,mmu-mir-6240-p5,direct_symbol_nonhuman,False,False
+SRDr000048,NRNA00105,novel-mir-451,DRUG00053,Aed Therapy,sensitive,Epilepsy,tissue,25984652,1,ncRNADrug DR_Curated,novel-mir-451,direct_symbol_nonhuman,False,False
+SRDr000049,NRNA00106,novel-mir-67,DRUG00053,Aed Therapy,sensitive,Epilepsy,tissue,25984652,1,ncRNADrug DR_Curated,novel-mir-67,direct_symbol_nonhuman,False,False
+SRDr000050,NRNA00107,novel-mir-9,DRUG00053,Aed Therapy,resistant,Epilepsy,tissue,25984652,1,ncRNADrug DR_Curated,novel-mir-9,direct_symbol_nonhuman,False,False
+SRDr000051,NRNA00108,ppy-miR-1269,DRUG00321,Cisplatin,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ppy-miR-1269,direct_symbol_nonhuman,False,False
+SRDr000052,NRNA00108,ppy-miR-1269,DRUG00625,Gefitinib,sensitive,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ppy-miR-1269,direct_symbol_nonhuman,False,False
+SRDr000053,NRNA00127,rno-mir-301a,DRUG00479,Doxorubicin,sensitive,Breast Cancer,cell line (MCF-7),18971180,1,ncRNADrug DR_Curated,rno-mir-301a,direct_symbol_nonhuman,False,False
+SRDr000054,NRNA00128,rno-mir-93,DRUG00479,Doxorubicin,sensitive,Breast Cancer,cell line (MCF-7),18971180,1,ncRNADrug DR_Curated,rno-mir-93,direct_symbol_nonhuman,False,False
+SRDr000055,NRNA00129,ssc-miR-1285-p3,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ssc-miR-1285-p3,direct_symbol_nonhuman,False,False
+SRDr000056,NRNA00129,ssc-miR-1285-p3,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ssc-miR-1285-p3,direct_symbol_nonhuman,False,False
+SRDr000057,NRNA00130,ssc-mir-1285-p3,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,2,ncRNADrug DR_Curated,ssc-mir-1285-p3,direct_symbol_nonhuman,False,False
+SRDr000058,NRNA00130,ssc-mir-1285-p3,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,2,ncRNADrug DR_Curated,ssc-mir-1285-p3,direct_symbol_nonhuman,False,False
+SRDr000059,NRNA00131,ssc-mir-1285-p5,DRUG00321,Cisplatin,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ssc-mir-1285-p5,direct_symbol_nonhuman,False,False
+SRDr000060,NRNA00131,ssc-mir-1285-p5,DRUG00625,Gefitinib,resistant,Non-Small Cell Lung Cancer,"cell line (A549, HCC827)",30557872,1,ncRNADrug DR_Curated,ssc-mir-1285-p5,direct_symbol_nonhuman,False,False
+SRDr000061,NRNA00132,sv40-miR-S1-5p,DRUG00711,Imatinib,sensitive,Chronic Myelogenous Leukemia,cell line (K562),29223442,1,ncRNADrug DR_Curated,sv40-miR-S1-5p,direct_symbol_nonhuman,False,False
