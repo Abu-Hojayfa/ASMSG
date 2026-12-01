@@ -1,0 +1,10 @@
+Fold 1: loss=0.2083, auroc=0.9666, auprc=0.9668, f1=0.9051
+Fold 2: loss=0.2296, auroc=0.9601, auprc=0.9522, f1=0.8836
+Fold 3: loss=0.3829, auroc=0.9350, auprc=0.9401, f1=0.8649
+Fold 4: loss=0.2044, auroc=0.9696, auprc=0.9686, f1=0.9000
+Fold 5: loss=0.2591, auroc=0.9608, auprc=0.9585, f1=0.8929
+
+===== 5-Fold Summary (dataset2 - LDA) =====
+Mean AUROC: 0.9584 +/- 0.0122
+Mean AUPRC: 0.9572 +/- 0.0104
+Mean F1:    0.8893 +/- 0.0142

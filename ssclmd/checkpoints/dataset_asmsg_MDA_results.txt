@@ -1,0 +1,4 @@
+SSCLMD 5-Fold Cross-Validation Results on dataset_asmsg (MDA)
+Mean AUROC: 0.9761 +/- 0.0016
+Mean AUPRC: 0.9753 +/- 0.0021
+Mean F1:    0.9211 +/- 0.0028
