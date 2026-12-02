@@ -1,0 +1,23 @@
+# SMOKE-ONLY config for the dataset-v2 adapter graph (NEW file).
+# 2 epochs, single seed, CPU -- proves train.py consumes the adapter graph.
+# Any numbers produced with this config are SMOKE ONLY, not results.
+#   python src/train.py --config configs/dataset_v2_smoke.yaml \
+#       --graph outputs/dataset_v2/asmsg_hetero_graph_dataset_v2.pt
+seed_note: "smoke only"
+seeds: [42]
+epochs: 2
+patience: 15
+hidden: 128
+dropout: 0.3
+lr: 0.005
+weight_decay: 0.0001
+regime: random
+val_frac: 0.1
+test_frac: 0.1
+neg_strategy: uniform
+neg_ratio: 1
+ssl: false
+ssl_weight: 0.1
+gated_fusion: false
+disease_dim: 128
+data_seed: 42

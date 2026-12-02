@@ -1,0 +1,6 @@
+regime,bridge,seed,config_path,output_dir
+both_cold,on,42,configs/grid/both_cold_on_seed42.yaml,outputs/grid/both_cold_on_seed42
+both_cold,on,43,configs/grid/both_cold_on_seed43.yaml,outputs/grid/both_cold_on_seed43
+both_cold,on,44,configs/grid/both_cold_on_seed44.yaml,outputs/grid/both_cold_on_seed44
+both_cold,on,45,configs/grid/both_cold_on_seed45.yaml,outputs/grid/both_cold_on_seed45
+both_cold,on,46,configs/grid/both_cold_on_seed46.yaml,outputs/grid/both_cold_on_seed46

@@ -1,0 +1,34 @@
+# ASMSG v2 PHASE2 similarity-ablation config (NEW file).
+# FM-vs-similarity arm (see src/features_similarity/DESIGN_SIMILARITY_ABLATION.md):
+# regime random, drug_bridge on, ONE factor changed vs random_on_seed44 --
+# node features come from the per-seed similarity graph (RNA 2483-d GIP,
+# drug 384-d ChemBERTa unchanged, disease 1094-d GIP), built from the grid
+# run's persisted splits outputs/grid/random_on_seed44/splits/seed44/ into
+# outputs/phase2_similarity/random_seed44/. Run with:
+#   ../venv/bin/python src/train_phase2.py --config configs/phase2/similarity_random_on_seed44.yaml
+seed_note: 'PHASE2 similarity run random seed 44: hyperparameters identical to
+  configs/grid/random_on_seed44.yaml; graph/disease_dim/rna_dim/drug_dim/
+  output_dir differ (similarity graph + GIP dims).'
+seeds:
+- 44
+epochs: 100
+patience: 15
+hidden: 128
+dropout: 0.3
+lr: 0.005
+weight_decay: 0.0001
+regime: random
+val_frac: 0.1
+test_frac: 0.1
+neg_strategy: uniform
+neg_ratio: 1
+ssl: false
+ssl_weight: 0.1
+gated_fusion: false
+disease_dim: 1094
+rna_dim: 2483
+drug_dim: 384
+data_seed: 42
+drug_bridge: 'on'
+output_dir: outputs/phase2/similarity_random_on_seed44
+graph: outputs/phase2_similarity/random_seed44/asmsg_hetero_graph_similarity.pt

@@ -1,0 +1,29 @@
+# ASMSG v2 DISEASEBERT config (NEW file; adapted from configs/grid/random_on_seed45.yaml).
+# Same settings as the grid config; differences: graph is the PubMedBERT
+# disease-features graph, disease_dim 768 (rna_dim 640, drug_dim 384),
+# output_dir points at outputs/diseasebert/. Run with:
+#   ../venv/bin/python src/train_phase2.py --config configs/diseasebert/random_on_seed45.yaml
+seed_note: 'DISEASEBERT run random_on_seed45: adapted from configs/grid/random_on_seed45.yaml; only graph/disease_dim/rna_dim/drug_dim/output_dir differ. Runs under src/train_phase2.py.'
+seeds:
+- 45
+epochs: 100
+patience: 15
+hidden: 128
+dropout: 0.3
+lr: 0.005
+weight_decay: 0.0001
+regime: random
+val_frac: 0.1
+test_frac: 0.1
+neg_strategy: uniform
+neg_ratio: 1
+ssl: false
+ssl_weight: 0.1
+gated_fusion: false
+disease_dim: 768
+rna_dim: 640
+drug_dim: 384
+data_seed: 42
+drug_bridge: 'on'
+output_dir: outputs/diseasebert/random_on_seed45
+graph: outputs/disease_features_pubmedbert/asmsg_hetero_graph_diseasebert.pt

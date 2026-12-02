@@ -1,0 +1,26 @@
+# ASMSG v2 config for the dataset-v2 adapter graph (NEW file).
+# Same hyperparameters as configs/default.yaml; the difference is only the
+# graph it is paired with. train.py is NOT modified -- pass the graph via
+# its existing --graph flag:
+#   python src/train.py --config configs/dataset_v2.yaml \
+#       --graph outputs/dataset_v2/asmsg_hetero_graph_dataset_v2.pt
+# disease_dim (128) must match the adapter graph's seeded disease features;
+# train.py enforces this and will raise if they disagree.
+seed_note: "PILOT copy of dataset_v2.yaml: single seed 42 only; every seed re-splits and re-trains. Drug (RNA-drug) relation has no config flag in train.py -- it is always included in message passing (train split only), so bridge is ON."
+seeds: [42]
+epochs: 100
+patience: 15
+hidden: 128
+dropout: 0.3
+lr: 0.005
+weight_decay: 0.0001
+regime: random
+val_frac: 0.1
+test_frac: 0.1
+neg_strategy: uniform
+neg_ratio: 1
+ssl: false
+ssl_weight: 0.1
+gated_fusion: false
+disease_dim: 128
+data_seed: 42

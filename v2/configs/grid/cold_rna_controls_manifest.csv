@@ -1,0 +1,11 @@
+regime,bridge,seed,config_path,output_dir
+cold_rna,off,42,configs/grid/cold_rna_off_seed42.yaml,outputs/grid/cold_rna_off_seed42
+cold_rna,off,43,configs/grid/cold_rna_off_seed43.yaml,outputs/grid/cold_rna_off_seed43
+cold_rna,off,44,configs/grid/cold_rna_off_seed44.yaml,outputs/grid/cold_rna_off_seed44
+cold_rna,off,45,configs/grid/cold_rna_off_seed45.yaml,outputs/grid/cold_rna_off_seed45
+cold_rna,off,46,configs/grid/cold_rna_off_seed46.yaml,outputs/grid/cold_rna_off_seed46
+cold_rna,randomised,42,configs/grid/cold_rna_randomised_seed42.yaml,outputs/grid/cold_rna_randomised_seed42
+cold_rna,randomised,43,configs/grid/cold_rna_randomised_seed43.yaml,outputs/grid/cold_rna_randomised_seed43
+cold_rna,randomised,44,configs/grid/cold_rna_randomised_seed44.yaml,outputs/grid/cold_rna_randomised_seed44
+cold_rna,randomised,45,configs/grid/cold_rna_randomised_seed45.yaml,outputs/grid/cold_rna_randomised_seed45
+cold_rna,randomised,46,configs/grid/cold_rna_randomised_seed46.yaml,outputs/grid/cold_rna_randomised_seed46
